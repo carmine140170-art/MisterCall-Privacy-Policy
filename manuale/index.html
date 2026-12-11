@@ -54,6 +54,7 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
     <a href="#bloccati">Numeri bloccati</a>
     <a href="#sicuri">Numeri sicuri</a>
     <a href="#notifiche-app">Notifiche e feedback</a>
+    <a href="#assistenza-familiare">Assistenza familiare</a>
     <a href="#pubblicita">Pubblicità e privacy</a>
     <a href="#max">MAX e abbonamento</a>
     <a href="#gestione">Gestione chiamate</a>
@@ -98,7 +99,7 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
   <div class="section-head"><span class="num">A</span><div><h2>Scegliere il livello di protezione</h2><p>Il livello selezionato determina il comportamento della protezione.</p></div></div>
   <div class="cards">
     <article class="level"><h3>OFF</h3><p>Protezione disattivata. MisterCall non applica il blocco tramite il livello di protezione.</p></article>
-    <article class="level base"><h3>BASE · Gratuito</h3><p>Protezione gratuita con filtri locali, controllo antispam online, liste personali, notifiche e silenziamento con eccezioni. Le chiamate bloccate vengono rifiutate. Include banner pubblicitari.</p></article>
+    <article class="level base"><h3>BASE · Gratuito</h3><p>Protezione gratuita con filtri locali, controllo antispam online, liste personali, notifiche e silenziamento con eccezioni. Dalla versione 1.0.11 puoi scegliere come gestire le chiamate bloccate. Include banner pubblicitari.</p></article>
     <article class="level max"><h3>MAX · Premium</h3><p>Abbonamento senza banner con controllo antispam rinforzato dalla consultazione di più database, gestione delle chiamate bloccate, Dual SIM, filtri numerici e backup.</p></article>
   </div>
   
@@ -143,6 +144,40 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 <p>In <b>Avanzate</b> puoi attivare o disattivare separatamente le notifiche per i nuovi numeri bloccati e quelle per un nuovo numero. Disattivare una notifica non disattiva la protezione.</p>
 <p>Dopo una chiamata consentita da un numero sconosciuto, la notifica può aprire la schermata <b>“CHIAMATA INDESIDERATA?”</b>: scegli <b>SÌ</b> per bloccare il numero oppure <b>NO</b> per considerarlo sicuro. Non viene proposta per ogni chiamata: contatti, numeri già nelle liste e numeri già valutati sono esclusi. La funzione richiede Android 12 o successivo e i permessi necessari.</p>
 <p>Se ignori la notifica senza scegliere SÌ o NO, il numero non viene considerato valutato e la domanda può ricomparire dopo una successiva chiamata.</p>
+<p>Per chiedere aiuto dalla notifica, configura prima una <a href="#assistenza-familiare">persona fidata in Assistenza familiare</a>.</p>
+</section>
+<section class="section" id="assistenza-familiare">
+  <div class="section-head"><span class="num">F</span><div><h2>Assistenza familiare</h2><p>Dalla versione 1.0.11, apri <b>Avanzate → Assistenza familiare</b> per chiedere aiuto via SMS o attivare la gestione remota.</p></div></div>
+
+  <h3>Scegli una persona fidata e chiedi aiuto via SMS</h3>
+  <ol>
+    <li>In <b>Ricevi assistenza</b>, attiva <b>Consenti assistenza familiare</b>. Inserisci il nome e il numero della persona fidata e tocca <b>Salva</b>. Puoi usare questa funzione anche con BASE.</li>
+    <li>Quando compare la notifica di un nuovo numero, espandila se serve e tocca <b>Chiedi aiuto a [nome]</b>. L’opzione è disponibile anche nella schermata di valutazione del numero.</li>
+    <li>Controlla il numero della chiamata e il destinatario, poi tocca <b>Apri Messaggi</b>. MisterCall prepara l’SMS e sei tu a inviarlo dall’app Messaggi.</li>
+  </ol>
+  <p>Per cambiare la persona fidata, usa <b>Modifica contatto</b>. Per togliere il contatto, usa <b>Rimuovi contatto</b>.</p>
+
+  <h3>Collega un familiare per la gestione remota</h3>
+  <p>Chi riceve aiuto può usare <b>BASE</b>. Chi assiste deve avere un abbonamento <b>MAX</b> attivo e selezionare MAX nella Home.</p>
+  <ol>
+    <li>Sul telefono assistito, scegli una persona fidata, attiva <b>Consenti assistenza familiare</b> e poi <b>Consenti gestione remota</b>. Leggi il riepilogo delle autorizzazioni e tocca <b>OK</b>.</li>
+    <li>Tocca <b>Apri gestione remota → Condividi invito</b> e invia il link solo alla persona che vuoi autorizzare.</li>
+    <li>Sul telefono di chi assiste, apri il link con MisterCall e tocca <b>Accetta invito</b>.</li>
+    <li>Sul telefono assistito, torna in <b>Gestione remota</b> e tocca <b>Conferma collegamento</b>. Quando compare <b>Familiare collegato</b>, la gestione è attiva.</li>
+  </ol>
+
+  <h3>Gestisci più familiari con MAX</h3>
+  <p>Ripeti l’invito e la conferma per ogni telefono assistito. In <b>Assisti un familiare → Apri elenco familiari</b>, tocca <b>Apri impostazioni</b> accanto alla persona che vuoi aiutare. Puoi distinguerla dalle altre con <b>Modifica nome</b>.</p>
+  <ul>
+    <li><b>Filtri di blocco.</b> Call center e spam, numeri nascosti, numeri stranieri e numeri fuori rubrica.</li>
+    <li><b>Gestione chiamate.</b> Scegli <b>Blocca in silenzio</b> o <b>Rifiuta chiamata</b>.</li>
+    <li><b>Notifiche.</b> Cambia <b>Notifiche chiamate bloccate</b> e <b>Notifica chiamata nuovo numero</b>.</li>
+  </ul>
+  <p>Ogni richiesta riguarda il familiare selezionato. <b>In attesa</b> indica che il suo telefono deve ancora applicarla. <b>Confermato</b> mostra l’ultimo valore applicato. Se il telefono assistito è offline, apri <b>Gestione remota</b> su quel telefono dopo aver ripristinato la connessione per aggiornare lo stato.</p>
+
+  <h3>Sospendi o revoca l’accesso</h3>
+  <p>Sul telefono assistito puoi spegnere <b>Consenti gestione remota</b> per sospendere i comandi e conservare il collegamento. Riattiva l’interruttore e conferma per riprendere la gestione. Per rimuovere l’accesso, tocca <b>Revoca collegamento o invito</b> in <b>Gestione remota</b>. Per collegarti di nuovo serve un nuovo invito.</p>
+  <p>Le autorizzazioni riguardano le impostazioni elencate qui. La rubrica, il registro chiamate, gli elenchi personali e le impostazioni Android restano sul telefono assistito.</p>
 </section>
 <section class="section" id="pubblicita">
 <div class="section-head"><span class="num">P</span><div><h2>Pubblicità e preferenze privacy</h2><p>Il consenso pubblicitario è separato dai permessi Android.</p></div></div>
@@ -157,8 +192,8 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
   <p>Per annullare il rinnovo, apri <b>Avanzate → Gestisci abbonamento</b> oppure la sezione <b>Abbonamenti</b> di Google Play. Dopo una reinstallazione o un cambio di telefono, usa <b>Ripristina acquisti</b> dalla schermata MAX con lo stesso account Google Play dell’acquisto. Per trasferire liste e impostazioni usa <a href="#backup">Backup e ripristino</a>.</p>
 </section>
 <section class="section" id="gestione">
-  <h2>Gestione delle chiamate bloccate · MAX</h2>
-  <p>Apri <b>Avanzate → Gestione chiamate</b> e scegli come gestire le chiamate bloccate.</p>
+  <h2>Gestione delle chiamate bloccate</h2>
+  <p>Apri <b>Avanzate → Gestione chiamate</b> e scegli come gestire le chiamate bloccate. Dalla versione 1.0.11 questa impostazione è disponibile anche in BASE.</p>
   <ul>
     <li><b>Rifiuta chiamata</b> equivale a premere Rifiuta nell’app Telefono.</li>
     <li><b>Blocca in silenzio</b> toglie la suoneria alla chiamata bloccata. Per vedere l’avviso a schermo, abilita MisterCall in <b>Mostra sopra altre app</b> quando Android apre le impostazioni. L’avviso scompare al termine della chiamata o toccando <b>HO CAPITO</b>. Il silenziamento funziona anche senza il permesso per mostrare l’avviso.</li>
@@ -193,6 +228,6 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 </section>
 </main>
 </div>
-<footer><strong>MisterCall</strong> · Manuale utente · Versione 1.0.6 (build 12)</footer>
+<footer><strong>MisterCall</strong> · Manuale utente · Aggiornato per la versione 1.0.11 (build 19)</footer>
 </body>
 </html>

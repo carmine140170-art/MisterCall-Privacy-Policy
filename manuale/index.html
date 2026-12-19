@@ -26,28 +26,38 @@ details{border:1px solid var(--line);border-radius:14px;padding:15px 18px;margin
 footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86rem}footer strong{color:var(--purple)}
 @media(max-width:850px){.hero{grid-template-columns:1fr;gap:24px}.hero-logo{width:150px;justify-self:start}.wrap{grid-template-columns:1fr;margin-top:-18px}nav{position:static;display:block}nav .links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.step-grid{grid-template-columns:1fr}.photo{max-width:540px;margin:auto}.cards{grid-template-columns:1fr}.options{grid-template-columns:1fr}}
 @media(max-width:480px){header{padding:18px 20px 48px}.hero{margin-top:28px}.hero h1{font-size:2.55rem}.wrap{padding:0 12px 40px;gap:14px}.intro,.section{border-radius:17px;padding:22px 18px}nav .links{grid-template-columns:1fr}.brand img{width:46px;height:46px}}
+
+.guide-pair{display:flex;justify-content:center;align-items:flex-start;gap:22px;flex-wrap:wrap;margin:20px auto}
+.guide-pair figure{margin:0;width:min(100%,266px);text-align:center}
+.guide-pair img{display:block;width:100%;height:auto;border-radius:20px;border:1px solid var(--line)}
+.guide-pair figcaption{font-size:.95rem;font-weight:650;margin-top:8px}
+.start{display:inline-block;padding:12px 20px;background:#fff;color:#164b91;border-radius:24px;text-decoration:none;font-weight:bold;margin:16px 0 0}
+@media(min-width:851px){nav{max-height:calc(100vh - 40px);overflow:auto}}
+@media(max-width:850px){.wrap main{min-width:0;width:100%}.wrap{display:flex;flex-direction:column;align-items:stretch}nav{max-height:230px;overflow:auto}}
 </style>
 </head>
 <body>
 <div class="topbar"></div>
 <header>
-  <div class="brand"><img src="assets/logo-mistercall.jpg" alt="Logo MisterCall"><span>Guida ufficiale · Manuale utente</span></div>
+  <div class="brand"><img src="assets/icona-v23.png" alt="Logo MisterCall"><span>Guida ufficiale · Manuale utente</span></div>
   <div class="hero">
-    <div><div class="eyebrow">Protezione dalle chiamate indesiderate</div><h1>Manuale di<br>MisterCall</h1><p>Una guida semplice e ordinata per completare la prima configurazione e conoscere le funzioni principali dell’app Android.</p></div>
-    <img class="hero-logo" src="assets/logo-mistercall.jpg" alt="MisterCall, icona dell’app">
+    <div><div class="eyebrow">Protezione dalle chiamate indesiderate</div><h1>Manuale di<br>MisterCall</h1><p>Versione 1.0.15 · Android</p><a class="start" href="#panoramica">Attiva la protezione</a> <a class="start" href="#indice">Indice</a></div>
+    <img class="hero-logo" src="assets/icona-v23.png" alt="MisterCall, icona dell’app">
   </div>
 </header>
 <div class="wrap">
-<nav aria-label="Indice del manuale">
+<nav id="indice" aria-label="Indice del manuale">
   <div class="navtitle">Indice della guida</div>
   <div class="links">
     <a href="#benvenuto">Benvenuto</a>
     <a href="#panoramica">Prima configurazione</a>
-    <a href="#notifiche">1 · Notifiche</a>
-    <a href="#contatti">2 · Contatti</a>
-    <a href="#telefono">3 · Telefono e chiamate</a>
-    <a href="#sospensione">4 · Sospensione app</a>
-    <a href="#callerid">5 · ID chiamante e spam</a>
+    <a href="#contatti">1 · Contatti</a>
+    <a href="#telefono">2 · Telefono</a>
+    <a href="#notifiche">3 · Notifiche</a>
+    <a href="#callerid">4 · App antispam</a>
+    <a href="#conferma">Verifica la protezione</a>
+    <a href="#ripresa">Riprendi la configurazione</a>
+    <a href="#sospensione">App inutilizzate (facoltativo)</a>
     <a href="#livelli">Livelli di protezione</a>
     <a href="#opzioni">Filtri e controllo antispam</a>
     <a href="#orari">Silenziamento e contatti</a>
@@ -68,32 +78,52 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 <section class="intro" id="benvenuto">
   <span class="pill">Guida utente</span><h2>Benvenuto in MisterCall</h2>
   <p>MisterCall è un’app pensata per aiutarti a proteggerti dalle chiamate indesiderate, come quelle provenienti da call center e numeri riconosciuti come spam.</p>
-  <p>Questa guida accompagna passo dopo passo nella configurazione iniziale e nell’utilizzo delle funzioni disponibili.</p><p>Guida per MisterCall <b>1.0.6 (build 12)</b>, disponibile su Google Play. Il filtro automatico richiede Android 10 o successivo e il ruolo <b>ID chiamante e spam</b>.</p>
-  <div class="notice"><strong>Prima di iniziare</strong>Installa MisterCall da Google Play. Una volta installata, apri l’app e premi <b>ATTIVA MISTERCALL</b> per avviare la procedura guidata. Al termine della configurazione, BASE si attiva quando tutti i requisiti richiesti sono soddisfatti. Se manca un requisito, segui l’avviso mostrato dall’app.</div>
-</section>
+  <p>Il filtro automatico richiede Android 10 o successivo e la possibilità di scegliere un’app per l’identificazione delle chiamate e dello spam.</p>
+<p>Hai già iniziato? <a href="#ripresa">Riprendi la configurazione</a>. Se la Home mostra già BASE o MAX, puoi passare ai <a href="#opzioni">filtri di blocco</a>.</p></section>
 <section class="section" id="panoramica">
-  <div class="section-head"><span class="num">✓</span><div><h2>Prima configurazione</h2><p>Dalla Home, tocca Attiva MisterCall e segui le richieste di Android. Alcuni passaggi possono essere già completati.</p></div></div>
-  <ol><li>Consenti le notifiche.</li><li>Consenti l’accesso ai contatti.</li><li>Consenti l’accesso al telefono e alle chiamate.</li><li>Disattiva la sospensione dell’attività se l’app è inutilizzata.</li><li>Scegli MisterCall per ID chiamante e spam.</li></ol>
-</section>
-<section class="section" id="notifiche">
-  <div class="section-head"><span class="num">1</span><div><h2>Consenti le notifiche</h2><p>La richiesta viene mostrata da Android durante la configurazione.</p></div></div>
-  <div class="step-grid"><div><p>Su Android 13 o successivo, quando compare la richiesta, tocca <b>CONSENTI</b>. Le notifiche permettono a MisterCall di mostrarti le comunicazioni previste dall’app.</p><div class="action"><b>Cosa fare</b>Premi <strong>CONSENTI</strong> nella finestra di Android.</div></div><figure class="photo"><img src="assets/consenti-notifiche.jpg" alt="Schermata Android per consentire le notifiche a MisterCall"><figcaption>Richiesta di autorizzazione alle notifiche</figcaption></figure></div>
+<div class="section-head"><span class="num">✓</span><div><h2>Prima configurazione</h2></div></div>
+<p>Apri MisterCall. Nella schermata di benvenuto tocca <b>Attiva la protezione</b>. La guida spiega a cosa serve ogni richiesta prima di aprire la finestra di Android.</p>
+<p>Segui i passaggi per <a href="#contatti">contatti</a>, <a href="#telefono">telefono</a>, <a href="#notifiche">notifiche</a> e <a href="#callerid">app antispam</a>. La guida salta quelli già completati. Se un pulsante è fuori schermo, scorri verso il basso.</p>
+<p>Puoi toccare le immagini per ingrandirle. Le finestre di Android possono variare in base al telefono.</p>
+<div class="guide-pair"><figure><a href="assets/benvenuto.png"><img loading="lazy" width="720" height="1600" src="assets/benvenuto.png" alt="Benvenuto in MisterCall con i pulsanti Attiva la protezione e Continua più tardi"></a><figcaption>Tocca «Attiva la protezione»</figcaption></figure></div>
 </section>
 <section class="section" id="contatti">
-  <div class="section-head"><span class="num">2</span><div><h2>Consenti l’accesso ai contatti</h2><p>Concedi il permesso quando compare la richiesta.</p></div></div>
-  <div class="step-grid"><div><p>Quando compare la richiesta relativa ai contatti, tocca <b>CONSENTI</b>. Questo permesso permette di riconoscere i numeri in rubrica: i contatti riconosciuti hanno precedenza sui filtri di blocco, anche se esteri o presenti nei Bloccati. Il silenziamento programmato usa le eccezioni che scegli separatamente. Senza il permesso, MisterCall non può riconoscerli. Il riconoscimento della rubrica avviene sul dispositivo.</p><div class="action"><b>Cosa fare</b>Premi <strong>CONSENTI</strong> nella finestra di Android.</div></div><figure class="photo"><img src="assets/consenti-contatti.jpg" alt="Schermata Android per consentire l’accesso ai contatti"><figcaption>Richiesta di accesso ai contatti</figcaption></figure></div>
+<div class="section-head"><span class="num">1</span><div><h2>Riconosci i tuoi contatti</h2></div></div>
+<p>La rubrica permette a MisterCall di distinguere i numeri salvati da quelli sconosciuti.</p><p>Tocca <b>Autorizza i contatti</b>. Quando Android chiede il permesso, scegli <b>Consenti</b>.</p>
+<div class="guide-pair"><figure><a href="assets/contatti.png"><img loading="lazy" width="720" height="1600" src="assets/contatti.png" alt="Riconosci i tuoi contatti nella guida di MisterCall"></a><figcaption>Autorizza i contatti</figcaption></figure><figure><a href="assets/consenso-contatti.png"><img loading="lazy" width="720" height="1600" src="assets/consenso-contatti.png" alt="Richiesta Android per accesso ai contatti"></a><figcaption>Scegli «Consenti»</figcaption></figure></div>
 </section>
 <section class="section" id="telefono">
-  <div class="section-head"><span class="num">3</span><div><h2>Consenti telefono e chiamate</h2><p>Autorizzazione necessaria per le funzioni di gestione delle chiamate.</p></div></div>
-  <div class="step-grid"><div><p>Quando Android mostra la richiesta relativa al telefono o alle chiamate, tocca <b>CONSENTI</b>. Questa autorizzazione è necessaria per le funzioni di gestione delle chiamate previste dall’app.</p><div class="action"><b>Cosa fare</b>Premi <strong>CONSENTI</strong> nella finestra di Android.</div></div><figure class="photo"><img src="assets/consenti-telefono.jpg" alt="Schermata Android per consentire a MisterCall di effettuare e gestire telefonate"><figcaption>Richiesta di autorizzazione per le telefonate</figcaption></figure></div>
+<div class="section-head"><span class="num">2</span><div><h2>Rileva la fine delle chiamate</h2></div></div>
+<p>MisterCall usa lo stato del telefono per capire quando termina una chiamata e proporti di classificare il numero. Android può mostrare la dicitura «effettuare e gestire telefonate».</p><p>Tocca <b>Autorizza il telefono</b>. Quando Android chiede il permesso, scegli <b>Consenti</b>.</p>
+<div class="guide-pair"><figure><a href="assets/telefono.png"><img loading="lazy" width="720" height="1600" src="assets/telefono.png" alt="Rileva la fine delle chiamate nella guida di MisterCall"></a><figcaption>Autorizza il telefono</figcaption></figure><figure><a href="assets/consenso-telefono.png"><img loading="lazy" width="720" height="1600" src="assets/consenso-telefono.png" alt="Richiesta Android per gestione delle telefonate"></a><figcaption>Scegli «Consenti»</figcaption></figure></div>
 </section>
-<section class="section" id="sospensione">
-  <div class="section-head"><span class="num">4</span><div><h2>Disattiva la sospensione dell’app</h2><p>Questo passaggio viene aperto automaticamente da MisterCall.</p></div></div>
-  <div class="step-grid"><div><p>Se la sospensione è attiva, MisterCall apre le impostazioni dell’app. Dopo aver disattivato l’opzione, torna a MisterCall per proseguire.</p><div class="action"><b>Cosa fare</b>Disattiva l’interruttore <strong>“Sospendi l’attività dell’app se inutilizzata”</strong>.</div></div><figure class="photo"><img src="assets/sospensione-app.jpg" alt="Informazioni app Android con l'opzione Sospendi l'attività dell'app se inutilizzata"><figcaption>Disattivazione della sospensione automatica</figcaption></figure></div>
+<section class="section" id="notifiche">
+<div class="section-head"><span class="num">3</span><div><h2>Decidi chi bloccare</h2></div></div>
+<p>Dopo una chiamata da un numero nuovo puoi aprire la notifica per bloccarlo o salvarlo tra i numeri sicuri.</p><p>Tocca <b>Abilita le notifiche</b>. Quando Android chiede il permesso, scegli <b>Consenti</b>. Se si aprono le impostazioni, abilita le notifiche di MisterCall e torna alla guida.</p>
+<div class="guide-pair"><figure><a href="assets/notifiche.png"><img loading="lazy" width="720" height="1600" src="assets/notifiche.png" alt="Decidi chi bloccare nella guida di MisterCall"></a><figcaption>Abilita le notifiche</figcaption></figure><figure><a href="assets/consenso-notifiche.png"><img loading="lazy" width="720" height="1600" src="assets/consenso-notifiche.png" alt="Richiesta Android per invio di notifiche"></a><figcaption>Scegli «Consenti»</figcaption></figure></div>
 </section>
 <section class="section" id="callerid">
-  <div class="section-head"><span class="num">5</span><div><h2>Imposta MisterCall per ID chiamante e spam</h2><p>Ultimo passaggio della configurazione iniziale.</p></div></div>
-  <div class="step-grid"><div><p>Dopo le autorizzazioni, Android chiede quale app usare per ID chiamante e spam. Seleziona <b>MisterCall</b> e premi <b>IMPOSTA PREDEFINITO</b>, se richiesto.</p><div class="notice warning"><strong>Attenzione</strong>Questa impostazione non sostituisce l’app con cui componi i numeri ed effettui le chiamate.</div></div><figure class="photo"><img src="assets/id-chiamante-spam.jpg" alt="Schermata Android per impostare MisterCall come app ID chiamante e spam"><figcaption>Seleziona MisterCall e conferma</figcaption></figure></div>
+<div class="section-head"><span class="num">4</span><div><h2>Scegli MisterCall</h2></div></div>
+<p>Tocca <b>Scegli l’app antispam</b>. Nella finestra di Android seleziona <b>MisterCall</b> come app per ID chiamante e spam. Conferma con <b>Imposta predefinito</b>.</p><div class="notice"><strong>Il pulsante è grigio?</strong>Tocca prima il cerchio accanto a MisterCall. Se hai annullato, ripeti il passaggio dalla guida.</div>
+<div class="guide-pair"><figure><a href="assets/antispam.png"><img loading="lazy" width="720" height="1600" src="assets/antispam.png" alt="Passaggio 4 di 4 nella guida"></a><figcaption>Scegli l’app antispam</figcaption></figure><figure><a href="assets/scelta.png"><img loading="lazy" width="720" height="1600" src="assets/scelta.png" alt="MisterCall selezionato per ID chiamante e spam"></a><figcaption>Conferma la selezione</figcaption></figure></div>
+</section>
+<section class="section" id="conferma">
+<div class="section-head"><span class="num">✓</span><div><h2>Verifica che la protezione sia attiva</h2></div></div>
+<p>Alla prima attivazione, quando leggi <b>Protezione BASE attiva</b>, tocca <b>Vai alla Home</b>. Controlla il livello nella scheda «Livello di protezione». Se hai mantenuto <b>OFF</b>, le chiamate non vengono bloccate. Seleziona BASE per attivare la protezione gratuita.</p>
+<p>Il pulsante <b>Scarica il manuale (PDF)</b> salva una copia sul telefono. Lo trovi anche in <b>Avanzate → Manuale utente</b>. Per leggere gli aggiornamenti torna su questa pagina.</p>
+<div class="guide-pair"><figure><a href="assets/conferma.png"><img loading="lazy" width="720" height="1600" src="assets/conferma.png" alt="Protezione BASE attiva con i pulsanti per Home e manuale"></a><figcaption>Vai alla Home</figcaption></figure><figure><a href="assets/home-v23.png"><img loading="lazy" width="720" height="1600" src="assets/home-v23.png" alt="Home di MisterCall con BASE selezionato"></a><figcaption>Controlla il livello di protezione</figcaption></figure></div>
+</section>
+<section class="section" id="ripresa">
+<div class="section-head"><span class="num">?</span><div><h2>Riprendi la configurazione</h2></div></div>
+<p><b>Hai scelto «Continua più tardi»?</b> Nella Home tocca <b>Attiva MisterCall</b> e poi <b>Attiva la protezione</b> se ricompare il benvenuto. Se hai già scelto MisterCall come app antispam ma manca un permesso, tocca <b>Completa le autorizzazioni</b>.</p>
+<p><b>Vedi «Passaggio non completato»?</b> Tocca di nuovo il pulsante del passaggio. Se compare <b>Apri impostazioni</b>, apri le autorizzazioni di MisterCall, abilita quella richiesta e torna alla guida.</p>
+<p>Se Android non ripropone la scelta dell’app antispam, cerca «ID chiamante e spam» nelle impostazioni delle app predefinite. Se il telefono non offre questa funzione, puoi esplorare la Home ma il filtro automatico non è disponibile.</p>
+<div class="guide-pair"><figure><a href="assets/ripresa.png"><img loading="lazy" width="720" height="1600" src="assets/ripresa.png" alt="Home con protezione OFF e pulsante Attiva MisterCall"></a><figcaption>Riparti dalla Home</figcaption></figure><figure><a href="assets/riprova.png"><img loading="lazy" width="720" height="1600" src="assets/riprova.png" alt="Passaggio non completato dopo il rifiuto dei contatti"></a><figcaption>Riprova il passaggio</figcaption></figure></div>
+</section>
+<section class="section" id="sospensione">
+<div class="section-head"><span class="num">i</span><div><h2>App inutilizzate · Facoltativo</h2></div></div>
+<p>Android può sospendere i permessi se non apri l’app per molto tempo. Se nella Home vedi <b>Verifica app inutilizzate</b>, puoi toccarlo e disattivare la sospensione automatica per MisterCall. Il nome dell’opzione varia in base al telefono.</p><p>Puoi completare la guida anche senza cambiare questa impostazione.</p>
+
 </section>
 <section class="section" id="livelli">
   <div class="section-head"><span class="num">A</span><div><h2>Scegliere il livello di protezione</h2><p>Il livello selezionato determina il comportamento della protezione.</p></div></div>
@@ -182,7 +212,7 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 <section class="section" id="pubblicita">
 <div class="section-head"><span class="num">P</span><div><h2>Pubblicità e preferenze privacy</h2><p>Il consenso pubblicitario è separato dai permessi Android.</p></div></div>
 <p>In BASE possono comparire banner nella Home, in Avanzate, in Numeri sicuri, in Numeri bloccati e nella schermata di valutazione aperta dalla notifica dopo una chiamata. I banner hanno uno spazio dedicato, separato dai pulsanti.</p>
-<p>Quando richiesto, il modulo Google permette di scegliere le preferenze sul trattamento dei dati pubblicitari. La protezione telefonica non dipende dall’accettazione del consenso pubblicitario. In base alle scelte e alla disponibilità, possono comparire annunci limitati oppure nessun annuncio.</p>
+<p>Dopo la scelta di MisterCall come app antispam, la Home può mostrare il modulo per il consenso. Il modulo Google permette di scegliere le preferenze sul trattamento dei dati pubblicitari. La protezione telefonica non dipende dall’accettazione del consenso pubblicitario. In base alle scelte e alla disponibilità, possono comparire annunci limitati oppure nessun annuncio.</p>
 <p>Per rivedere le scelte, apri <b>Avanzate → Privacy pubblicità</b>, quando la voce è disponibile. In assenza di rete i banner possono non caricarsi; il controllo antispam esterno richiede invece una connessione.</p>
 <p>Consulta l’<a href="../">informativa privacy</a> per i dettagli sui dati trattati, sui servizi esterni e sulle richieste inviate dal modulo Contatti.</p>
 </section>
@@ -218,7 +248,7 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 <section class="section" id="assistenza">
   <div class="section-head"><span class="num">?</span><div><h2>Problemi frequenti</h2><p>Controlli semplici prima di chiedere assistenza.</p></div></div>
   <details open><summary>MisterCall non blocca una chiamata</summary><ul><li>Verifica che sia selezionato BASE o MAX e controlla i filtri attivi.</li><li>Completa la configurazione iniziale.</li><li>Controlla l’impostazione ID chiamante e spam.</li><li>Controlla se il numero è in rubrica o nei Sicuri. Per il filtro antispam online verifica la connessione.</li></ul></details>
-  <details><summary>Hai negato un permesso</summary><p>Apri le Impostazioni Android, seleziona <b>App &gt; MisterCall</b> e controlla le autorizzazioni disponibili.</p></details>
+  <details><summary>Hai negato un permesso</summary><p><a href="#ripresa">Riprendi la configurazione guidata</a> oppure apri le impostazioni Android, seleziona <b>App &gt; MisterCall</b> e controlla le autorizzazioni disponibili.</p></details>
   <details><summary>Devi contattare l’assistenza</summary><p>Usa il modulo <b>Contatti</b> nell’app oppure scrivi a <a href="mailto:mistercallsupport@gmail.com">mistercallsupport@gmail.com</a>. Indica il modello del telefono e il problema riscontrato. Il modulo richiede email e messaggio, consente un nome facoltativo e aggiunge automaticamente la versione Android.</p></details>
 </section>
 <section class="intro">
@@ -228,6 +258,6 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 </section>
 </main>
 </div>
-<footer><strong>MisterCall</strong> · Manuale utente · Aggiornato per la versione 1.0.11 (build 19)</footer>
+<footer><strong>MisterCall</strong> · Manuale utente · Versione 1.0.15 (build 23) · 19 dicembre 2026</footer>
 </body>
 </html>

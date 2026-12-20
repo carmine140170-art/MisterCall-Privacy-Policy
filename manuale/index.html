@@ -38,6 +38,10 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 #non-verificate img{aspect-ratio:1080/680;object-fit:cover;object-position:50% 58%;border:0;border-radius:12px}
 #non-verificate figure:last-child img{aspect-ratio:1080/630;object-position:50% 56.4%}
 #non-verificate figcaption{margin:0 0 8px;color:var(--purple)}
+.guide-pair.steps figure{width:min(100%,345px)}
+#non-verificate .steps figure img{aspect-ratio:auto}
+.guide-pair.steps figcaption{margin:8px 0 0;color:var(--purple)}
+.guide-pair.steps img{border-radius:12px}
 </style>
 </head>
 <body>
@@ -145,10 +149,17 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
     <article class="level max"><h3>MAX · Premium</h3><p>Abbonamento senza banner con controllo antispam rinforzato dalla consultazione di più database, gestione delle chiamate bloccate, Dual SIM, filtri numerici e backup.</p></article>
   </div>
   
+  <div class="guide-pair steps">
+    <figure><a href="assets/livelli.webp"><img loading="lazy" width="778" height="484" src="assets/livelli.webp" alt="Ingrandisci la schermata. Nella Home scegli OFF, BASE o MAX."></a><figcaption>Nella Home scegli OFF, BASE o MAX.</figcaption></figure>
+    <figure><a href="assets/menu.webp"><img loading="lazy" width="778" height="128" src="assets/menu.webp" alt="Ingrandisci la schermata. Dal menu in basso apri le liste e le impostazioni avanzate."></a><figcaption>Dal menu in basso apri le liste e le impostazioni avanzate.</figcaption></figure>
+  </div>
 </section>
 <section class="section" id="opzioni">
   <h2>Filtri e controllo antispam</h2>
   <p>Nella Home, sotto <b>Impostazioni di blocco</b>, puoi scegliere quali filtri attivare in BASE e MAX.</p>
+  <div class="guide-pair steps">
+    <figure><a href="assets/filtri-base.webp"><img loading="lazy" width="778" height="800" src="assets/filtri-base.webp" alt="Ingrandisci la schermata. Attiva solo i filtri che vuoi usare. Gli interruttori viola indicano i filtri attivi."></a><figcaption>Attiva solo i filtri che vuoi usare. Gli interruttori viola indicano i filtri attivi.</figcaption></figure>
+  </div>
   <ul>
     <li><b>Blocca call center e spam</b> attiva il controllo online per i numeri che arrivano alla verifica antispam. In BASE il controllo usa un database antispam. In MAX il controllo può consultare più database antispam. In caso di problemi di rete puoi scegliere come gestire le <a href="#non-verificate">chiamate non verificate</a>. I filtri locali continuano a funzionare.</li>
     <li><b>Blocca numeri nascosti</b> riguarda le chiamate che non mostrano il numero del chiamante.</li>
@@ -174,6 +185,9 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
   <h3>Cosa succede a fine chiamata?</h3>
   <p><b>Con l’opzione disattivata</b>, la chiamata squilla normalmente. Se hai attivato <b>Notifica chiamata nuovo numero</b>, puoi ricevere la consueta domanda sul blocco del numero.</p>
   <p><b>Con l’opzione attivata</b>, dopo una chiamata silenziata per precauzione ricevi l’avviso <b>Chiamata silenziata per precauzione</b> anche se hai disattivato <b>Notifica chiamata nuovo numero</b>. Tocca l’avviso e scegli <b>SÌ</b> per bloccare il numero oppure <b>NO</b> per aggiungerlo ai Sicuri. Se ignori l’avviso, il numero resta fuori da entrambe le liste.</p>
+  <div class="guide-pair steps">
+    <figure><a href="assets/avviso-notifica.webp"><img loading="lazy" width="778" height="264" src="assets/avviso-notifica.webp" alt="Ingrandisci la schermata. Tocca l’avviso di chiamata silenziata per decidere come gestire il numero."></a><figcaption>Tocca l’avviso di chiamata silenziata per decidere come gestire il numero.</figcaption></figure>
+  </div>
   <div class="notice"><strong>Per ricevere l’avviso</strong>Nelle impostazioni di Android apri <b>App → MisterCall → Notifiche</b> e consenti le notifiche, inclusa la categoria <b>Feedback chiamate</b>.</div>
   <p>Questa scelta riguarda solo i numeri che MisterCall non riesce a verificare. Restano valide le regole per le <a href="#gestione">chiamate bloccate</a> e il <a href="#orari">silenziamento per fascia oraria</a>.</p>
 </section>
@@ -186,6 +200,10 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
     <li>Tocca <b>Salva</b>. In seguito usa <b>Modifica contatti e orari</b> oppure spegni l’interruttore per interrompere il silenziamento.</li>
   </ol>
   <p>Durante la fascia, se l’elenco delle eccezioni è vuoto vengono silenziate tutte le chiamate che passano i filtri.</p>
+  <div class="guide-pair steps">
+    <figure><a href="assets/orari.webp"><img loading="lazy" width="778" height="722" src="assets/orari.webp" alt="Ingrandisci la schermata. Senza fascia oraria il silenziamento resta sempre attivo per chi non è autorizzato."></a><figcaption>Senza fascia oraria il silenziamento resta sempre attivo per chi non è autorizzato.</figcaption></figure>
+    <figure><a href="assets/fascia.webp"><img loading="lazy" width="778" height="778" src="assets/fascia.webp" alt="Ingrandisci la schermata. Per limitarlo a un periodo, imposta gli orari, scegli i contatti e salva."></a><figcaption>Per limitarlo a un periodo, imposta gli orari, scegli i contatti e salva.</figcaption></figure>
+  </div>
 </section>
 <section class="section" id="bloccati">
   <div class="section-head"><span class="num">≡</span><div><h2>Consultare i numeri bloccati</h2><p>Consulta le chiamate bloccate e registrate nell’app.</p></div></div>
@@ -195,11 +213,18 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 <p>Aprire la schermata non blocca automaticamente il numero: <b>CHIUDI</b> o Indietro annullano l'operazione. La condivisione e il menu di selezione del testo dipendono dall'app utilizzata; se non sono supportati, usa copia/incolla o l'inserimento manuale. MisterCall non legge direttamente il registro. Se il numero è nei Sicuri, viene mostrato un avviso prima del suo spostamento nei Bloccati. I contatti riconosciuti in rubrica mantengono la precedenza sui blocchi.</p>
 <p>Con <b>SBLOCCA</b> rimuovi un numero dai Bloccati e lo aggiungi ai Sicuri.</p>
 <div class="notice"><strong>Versioni precedenti</strong>La funzione “SCEGLI DALLE CHIAMATE”, con fino a 10 numeri recenti e permesso Registro chiamate, appartiene alle versioni precedenti. Nella nuova versione è sostituita dalla condivisione o dall'inserimento manuale; non esiste un limite di 10 elementi per la lista Bloccati.</div>
+  <div class="guide-pair steps">
+    <figure><a href="assets/bloccati.webp"><img loading="lazy" width="778" height="449" src="assets/bloccati.webp" alt="Ingrandisci la schermata. Inserisci il numero o apri il registro chiamate."></a><figcaption>Inserisci il numero o apri il registro chiamate.</figcaption></figure>
+    <figure><a href="assets/conferma-blocco.webp"><img loading="lazy" width="778" height="549" src="assets/conferma-blocco.webp" alt="Ingrandisci la schermata. Controlla il numero e tocca CONFERMA."></a><figcaption>Controlla il numero e tocca CONFERMA.</figcaption></figure>
+  </div>
 </section>
 <section class="section" id="sicuri">
 <div class="section-head"><span class="num">✓</span><div><h2>Numeri sicuri</h2><p>Gestisci le scelte personali sui numeri.</p></div></div>
 <p>Apri <b>Numeri sicuri</b> dalla Home. Per aggiungere un numero, seleziona il prefisso se necessario, digita o incolla il numero, tocca <b>AGGIUNGI AI SICURI</b> e conferma. Se il numero è già nei Bloccati, <b>SPOSTA QUI</b> lo trasferisce nei Sicuri. Un numero entra nei Sicuri anche quando lo sblocchi dai Bloccati o rispondi <b>NO</b> alla domanda sulla chiamata indesiderata.</p>
 <p>Con <b>BLOCCA</b> lo rimuovi dai Sicuri e lo aggiungi ai Bloccati. I contatti in rubrica vengono riconosciuti separatamente e non vengono aggiunti automaticamente a questa lista.</p>
+  <div class="guide-pair steps">
+    <figure><a href="assets/sicuri.webp"><img loading="lazy" width="778" height="487" src="assets/sicuri.webp" alt="Ingrandisci la schermata. Controlla il prefisso, inserisci il numero e tocca AGGIUNGI AI SICURI."></a><figcaption>Controlla il prefisso, inserisci il numero e tocca AGGIUNGI AI SICURI.</figcaption></figure>
+  </div>
 </section>
 <section class="section" id="notifiche-app">
 <div class="section-head"><span class="num">N</span><div><h2>Notifiche e domanda dopo la chiamata</h2><p>Le impostazioni delle notifiche sono disponibili in BASE e MAX.</p></div></div>
@@ -207,6 +232,10 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 <p>Dopo una chiamata consentita da un numero sconosciuto, la notifica può aprire la schermata <b>“CHIAMATA INDESIDERATA?”</b>: scegli <b>SÌ</b> per bloccare il numero oppure <b>NO</b> per considerarlo sicuro. Non viene proposta per ogni chiamata: contatti, numeri già nelle liste e numeri già valutati sono esclusi. La funzione richiede Android 12 o successivo e i permessi necessari.</p>
 <p>Se ignori la notifica senza scegliere SÌ o NO, il numero non viene considerato valutato e la domanda può ricomparire dopo una successiva chiamata.</p>
 <p>Per chiedere aiuto dalla notifica, configura prima una <a href="#assistenza-familiare">persona fidata in Assistenza familiare</a>.</p>
+  <div class="guide-pair steps">
+    <figure><a href="assets/notifiche-app.webp"><img loading="lazy" width="778" height="614" src="assets/notifiche-app.webp" alt="Ingrandisci la schermata. Scegli quali notifiche ricevere in Avanzate."></a><figcaption>Scegli quali notifiche ricevere in Avanzate.</figcaption></figure>
+    <figure><a href="assets/scelta.webp"><img loading="lazy" width="778" height="482" src="assets/scelta.webp" alt="Ingrandisci la schermata. SÌ blocca il numero. NO lo aggiunge ai Sicuri."></a><figcaption>SÌ blocca il numero. NO lo aggiunge ai Sicuri.</figcaption></figure>
+  </div>
 </section>
 <section class="section" id="assistenza-familiare">
   <div class="section-head"><span class="num">F</span><div><h2>Assistenza familiare</h2><p>Dalla versione 1.0.11, apri <b>Avanzate → Assistenza familiare</b> per chiedere aiuto via SMS o attivare la gestione remota.</p></div></div>
@@ -219,6 +248,10 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
   </ol>
   <p>Per cambiare la persona fidata, usa <b>Modifica contatto</b>. Per togliere il contatto, usa <b>Rimuovi contatto</b>.</p>
 
+  <div class="guide-pair steps">
+    <figure><a href="assets/famiglia.webp"><img loading="lazy" width="778" height="865" src="assets/famiglia.webp" alt="Ingrandisci la schermata. Per chiedere aiuto, attiva Consenti assistenza familiare."></a><figcaption>Per chiedere aiuto, attiva Consenti assistenza familiare.</figcaption></figure>
+    <figure><a href="assets/demo-form.webp"><img loading="lazy" width="778" height="778" src="assets/demo-form.webp" alt="Ingrandisci la schermata. Inserisci nome e numero della persona fidata e salva. I dati mostrati sono di esempio."></a><figcaption>Inserisci nome e numero della persona fidata e salva. I dati mostrati sono di esempio.</figcaption></figure>
+  </div>
   <h3>Collega un familiare per la gestione remota</h3>
   <p>Chi riceve aiuto può usare <b>BASE</b>. Chi assiste deve avere un abbonamento <b>MAX</b> attivo e selezionare MAX nella Home.</p>
   <ol>
@@ -228,6 +261,10 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
     <li>Sul telefono assistito, torna in <b>Gestione remota</b> e tocca <b>Conferma collegamento</b>. Quando compare <b>Familiare collegato</b>, la gestione è attiva.</li>
   </ol>
 
+  <div class="guide-pair steps">
+    <figure><a href="assets/gestione-remota.webp"><img loading="lazy" width="778" height="717" src="assets/gestione-remota.webp" alt="Ingrandisci la schermata. Controlla il contatto prima di attivare la gestione remota."></a><figcaption>Controlla il contatto prima di attivare la gestione remota.</figcaption></figure>
+    <figure><a href="assets/consenso-remoto.webp"><img loading="lazy" width="778" height="1259" src="assets/consenso-remoto.webp" alt="Ingrandisci la schermata. Leggi quali modifiche potrà fare il familiare prima di dare il consenso."></a><figcaption>Leggi quali modifiche potrà fare il familiare prima di dare il consenso.</figcaption></figure>
+  </div>
   <h3>Gestisci più familiari con MAX</h3>
   <p>Ripeti l’invito e la conferma per ogni telefono assistito. In <b>Assisti un familiare → Apri elenco familiari</b>, tocca <b>Apri impostazioni</b> accanto alla persona che vuoi aiutare. Puoi distinguerla dalle altre con <b>Modifica nome</b>.</p>
   <ul>
@@ -237,6 +274,9 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
   </ul>
   <p>Ogni richiesta riguarda il familiare selezionato. <b>In attesa</b> indica che il suo telefono deve ancora applicarla. <b>Confermato</b> mostra l’ultimo valore applicato. Se il telefono assistito è offline, apri <b>Gestione remota</b> su quel telefono dopo aver ripristinato la connessione per aggiornare lo stato.</p>
 
+  <div class="guide-pair steps">
+    <figure><a href="assets/fam-max.webp"><img loading="lazy" width="778" height="374" src="assets/fam-max.webp" alt="Ingrandisci la schermata. Per assistere un’altra persona con MAX, tocca Collega un familiare."></a><figcaption>Per assistere un’altra persona con MAX, tocca Collega un familiare.</figcaption></figure>
+  </div>
   <h3>Sospendi o revoca l’accesso</h3>
   <p>Sul telefono assistito puoi spegnere <b>Consenti gestione remota</b> per sospendere i comandi e conservare il collegamento. Riattiva l’interruttore e conferma per riprendere la gestione. Per rimuovere l’accesso, tocca <b>Revoca collegamento o invito</b> in <b>Gestione remota</b>. Per collegarti di nuovo serve un nuovo invito.</p>
   <p>Le autorizzazioni riguardano le impostazioni elencate qui. La rubrica, il registro chiamate, gli elenchi personali e le impostazioni Android restano sul telefono assistito.</p>
@@ -246,11 +286,17 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 <p>Dopo la scelta di MisterCall come app antispam, la Home può mostrare il modulo per il consenso. Il modulo Google permette di scegliere le preferenze sul trattamento dei dati pubblicitari. La protezione telefonica non dipende dall’accettazione del consenso pubblicitario. In base alle scelte e alla disponibilità, possono comparire annunci limitati oppure nessun annuncio.</p>
 <p>Per rivedere le scelte, apri <b>Avanzate → Privacy pubblicità</b>, quando la voce è disponibile.</p>
 <p>Consulta l’<a href="../">informativa privacy</a> per i dettagli sui dati trattati, sui servizi esterni e sulle richieste inviate dal modulo Contatti.</p>
+  <div class="guide-pair steps">
+    <figure><a href="assets/avanzate-max.webp"><img loading="lazy" width="778" height="140" src="assets/avanzate-max.webp" alt="Ingrandisci la schermata. In Avanzate tocca Privacy e pubblicità per rivedere le preferenze."></a><figcaption>In Avanzate tocca Privacy e pubblicità per rivedere le preferenze.</figcaption></figure>
+  </div>
 </section>
 <section class="section" id="max">
   <h2>MAX e abbonamento</h2>
   <p>Dalla Home, tocca <b>MAX</b> per vedere i piani mensile e annuale. In Italia, gli account idonei possono vedere <b>Inizia 7 giorni gratis</b> sul piano annuale. Prima di confermare, controlla nel riepilogo di Google Play il prezzo, la data del primo addebito e le condizioni di rinnovo.</p>
   <p>Per annullare il rinnovo, apri <b>Avanzate → Gestisci abbonamento</b> oppure la sezione <b>Abbonamenti</b> di Google Play. Dopo una reinstallazione o un cambio di telefono, usa <b>Ripristina acquisti</b> dalla schermata MAX con lo stesso account Google Play dell’acquisto. Per trasferire liste e impostazioni usa <a href="#backup">Backup e ripristino</a>.</p>
+  <div class="guide-pair steps">
+    <figure><a href="assets/abbonamento.webp"><img loading="lazy" width="778" height="1021" src="assets/abbonamento.webp" alt="Ingrandisci la schermata. Consulta le funzioni incluse in MisterCall MAX."></a><figcaption>Consulta le funzioni incluse in MisterCall MAX.</figcaption></figure>
+  </div>
 </section>
 <section class="section" id="gestione">
   <h2>Gestione delle chiamate bloccate</h2>
@@ -259,29 +305,49 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
     <li><b>Rifiuta chiamata</b> equivale a premere Rifiuta nell’app Telefono.</li>
     <li><b>Blocca in silenzio</b> toglie la suoneria alla chiamata bloccata. Per vedere l’avviso a schermo, abilita MisterCall in <b>Mostra sopra altre app</b> quando Android apre le impostazioni. L’avviso scompare al termine della chiamata o toccando <b>HO CAPITO</b>. Il silenziamento funziona anche senza il permesso per mostrare l’avviso.</li>
   </ul>
+  <div class="guide-pair steps">
+    <figure><a href="assets/gestione.webp"><img loading="lazy" width="778" height="657" src="assets/gestione.webp" alt="Ingrandisci la schermata. Scegli se silenziare o rifiutare le chiamate bloccate."></a><figcaption>Scegli se silenziare o rifiutare le chiamate bloccate.</figcaption></figure>
+  </div>
 </section>
 <section class="section" id="dualsim">
   <h2>Dual SIM · MAX</h2>
   <p>Su Android 11 o successivo, con due SIM attive, apri <b>Avanzate → Dualsim</b> e attiva <b>Attiva Dualsim</b>. Abbina le rubriche <b>Personale</b> e <b>Lavoro</b> alle linee e tocca <b>SALVA</b>. Se i nomi delle SIM sono uguali o assenti, usa <b>VERIFICA SIM NELLE IMPOSTAZIONI</b> per identificarle.</p>
+  <div class="guide-pair steps">
+    <figure><a href="assets/menu-max.webp"><img loading="lazy" width="778" height="670" src="assets/menu-max.webp" alt="Ingrandisci la schermata. In Avanzate apri Dualsim."></a><figcaption>In Avanzate apri Dualsim.</figcaption></figure>
+    <figure><a href="assets/dual-on.webp"><img loading="lazy" width="778" height="1640" src="assets/dual-on.webp" alt="Ingrandisci la schermata. Abbina ogni linea alla sua rubrica e salva. L’esempio mostra due SIM simulate."></a><figcaption>Abbina ogni linea alla sua rubrica e salva. L’esempio mostra due SIM simulate.</figcaption></figure>
+  </div>
   <p>Torna alla Home e usa <b>Filtri per linea</b> per gestire per ogni SIM il blocco dei numeri nascosti, stranieri e non in rubrica. La verifica dei contatti usa la rubrica associata alla linea. Se quella rubrica non è accessibile, il blocco dei numeri non in rubrica è disabilitato per la SIM interessata.</p>
 </section>
 <section class="section" id="filtri">
   <h2>Filtri numerici · MAX</h2>
   <p>Apri <b>Avanzate → Filtri numerici</b>. Tocca <b>AGGIUNGI FILTRO</b>, scegli <b>Inizia con</b>, <b>Contiene</b> o <b>Finisce con</b>, inserisci le cifre e salva. Puoi attivare, modificare o eliminare le regole singolarmente. Per i numeri italiani le regole sulle cifre ignorano +39 e 0039. Per gli altri includono il prefisso del Paese.</p>
+  <div class="guide-pair steps">
+    <figure><a href="assets/filtri-max.webp"><img loading="lazy" width="778" height="1498" src="assets/filtri-max.webp" alt="Ingrandisci la schermata. Apri AGGIUNGI FILTRO per creare una regola."></a><figcaption>Apri AGGIUNGI FILTRO per creare una regola.</figcaption></figure>
+    <figure><a href="assets/regola.webp"><img loading="lazy" width="778" height="835" src="assets/regola.webp" alt="Ingrandisci la schermata. Scegli dove cercare le cifre, inseriscile e salva."></a><figcaption>Scegli dove cercare le cifre, inseriscile e salva.</figcaption></figure>
+  </div>
   <p>In <b>Prefissi internazionali</b> puoi bloccare i prefissi selezionati o bloccare tutti i prefissi tranne quelli selezionati. Disattiva <b>Blocca numeri stranieri</b> per personalizzare i prefissi. Puoi anche aggiungere un Paese o un’area. I numeri senza + o 00 vengono trattati come italiani. Se scegli <b>Blocca tutti i prefissi tranne…</b> e lasci la lista vuota, il filtro blocca tutti i numeri, salvo contatti riconosciuti e Sicuri.</p>
   <p>Usa <b>PROVA UN NUMERO</b> per controllare le regole numeriche e il blocco dei numeri stranieri. L’esito di una chiamata reale dipende anche da rubrica, liste personali e altri filtri. Una regola numerica non aggiunge da sola il numero ai Bloccati.</p>
+  <div class="guide-pair steps">
+    <figure><a href="assets/prova.webp"><img loading="lazy" width="778" height="654" src="assets/prova.webp" alt="Ingrandisci la schermata. Inserisci un numero di prova per verificare le regole."></a><figcaption>Inserisci un numero di prova per verificare le regole.</figcaption></figure>
+  </div>
 </section>
 <section class="section" id="backup">
   <h2>Backup e ripristino · MAX</h2>
   <p>Apri <b>Avanzate → Backup e ripristino</b>. Con <b>Esegui backup</b> scegli dove salvare il file. Include le liste Bloccati e Sicuri con le date disponibili, le opzioni di blocco e notifica, la modalità di gestione delle chiamate, i filtri numerici e le impostazioni Dual SIM. Conserva il file in un posto sicuro perché contiene i numeri delle tue liste.</p>
   <p>Per importarlo, tocca <b>Ripristina backup</b>, scegli il file e conferma <b>Ripristina tutto</b>. Il ripristino sostituisce le liste e le impostazioni coperte dal backup. Se importi un backup precedente privo di filtri numerici, le regole attuali vengono azzerate. Sul nuovo telefono configura di nuovo i permessi Android, il livello di protezione e gli orari di silenziamento con le relative eccezioni.</p>
+  <div class="guide-pair steps">
+    <figure><a href="assets/backup.webp"><img loading="lazy" width="778" height="740" src="assets/backup.webp" alt="Ingrandisci la schermata. Esegui backup salva una copia. Ripristina backup importa un file esistente."></a><figcaption>Esegui backup salva una copia. Ripristina backup importa un file esistente.</figcaption></figure>
+  </div>
 </section>
 <section class="section" id="assistenza">
   <div class="section-head"><span class="num">?</span><div><h2>Problemi frequenti</h2><p>Controlli semplici prima di chiedere assistenza.</p></div></div>
   <details open><summary>MisterCall non blocca una chiamata</summary><ul><li>Verifica che sia selezionato BASE o MAX e controlla i filtri attivi.</li><li>Completa la configurazione iniziale.</li><li>Controlla l’impostazione ID chiamante e spam.</li><li>Controlla se il numero è in rubrica o nei Sicuri. Per il filtro antispam online verifica la connessione.</li></ul></details>
   <details><summary>Perché una chiamata è stata silenziata?</summary><p>Se hai ricevuto l’avviso <b>Chiamata silenziata per precauzione</b>, MisterCall non è riuscito a verificare il numero. Per far squillare queste chiamate, disattiva <a href="#non-verificate">Silenzia le chiamate non verificate</a> in Avanzate. Controlla anche la <a href="#orari">fascia oraria</a> e la modalità silenziosa del telefono.</p></details>
   <details><summary>Hai negato un permesso</summary><p><a href="#ripresa">Riprendi la configurazione guidata</a> oppure apri le impostazioni Android, seleziona <b>App &gt; MisterCall</b> e controlla le autorizzazioni disponibili.</p></details>
-  <details><summary>Devi contattare l’assistenza</summary><p>Usa il modulo <b>Contatti</b> nell’app oppure scrivi a <a href="mailto:mistercallsupport@gmail.com">mistercallsupport@gmail.com</a>. Indica il modello del telefono e il problema riscontrato. Il modulo richiede email e messaggio, consente un nome facoltativo e aggiunge automaticamente la versione Android.</p></details>
+  <details><summary>Devi contattare l’assistenza</summary><p>Usa il modulo <b>Contatti</b> nell’app oppure scrivi a <a href="mailto:mistercallsupport@gmail.com">mistercallsupport@gmail.com</a>. Indica il modello del telefono e il problema riscontrato. Il modulo richiede email e messaggio, consente un nome facoltativo e aggiunge automaticamente la versione Android.</p>  <div class="guide-pair steps">
+    <figure><a href="assets/contatti-assistenza.webp"><img loading="lazy" width="778" height="863" src="assets/contatti-assistenza.webp" alt="Ingrandisci la schermata. Nel modulo Contatti inserisci email e messaggio, poi tocca INVIA."></a><figcaption>Nel modulo Contatti inserisci email e messaggio, poi tocca INVIA.</figcaption></figure>
+  </div>
+</details>
 </section>
 <section class="intro">
   <span class="pill">Configurazione completata</span><h2>Ora sei pronto a usare MisterCall</h2>

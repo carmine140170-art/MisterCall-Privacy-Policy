@@ -34,6 +34,10 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 .start{display:inline-block;padding:12px 20px;background:#fff;color:#164b91;border-radius:24px;text-decoration:none;font-weight:bold;margin:16px 0 0}
 @media(min-width:851px){nav{max-height:calc(100vh - 40px);overflow:auto}}
 @media(max-width:850px){.wrap main{min-width:0;width:100%}.wrap{display:flex;flex-direction:column;align-items:stretch}nav{max-height:230px;overflow:auto}}
+#non-verificate figure{width:min(100%,350px)}
+#non-verificate img{aspect-ratio:1080/680;object-fit:cover;object-position:50% 58%;border:0;border-radius:12px}
+#non-verificate figure:last-child img{aspect-ratio:1080/630;object-position:50% 56.4%}
+#non-verificate figcaption{margin:0 0 8px;color:var(--purple)}
 </style>
 </head>
 <body>
@@ -41,7 +45,7 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 <header>
   <div class="brand"><img src="assets/icona-v23.png" alt="Logo MisterCall"><span>Guida ufficiale · Manuale utente</span></div>
   <div class="hero">
-    <div><div class="eyebrow">Protezione dalle chiamate indesiderate</div><h1>Manuale di<br>MisterCall</h1><p>Versione 1.0.16 · Android</p><a class="start" href="#panoramica">Attiva la protezione</a> <a class="start" href="#indice">Indice</a></div>
+    <div><div class="eyebrow">Protezione dalle chiamate indesiderate</div><h1>Manuale di<br>MisterCall</h1><p>Versione 1.0.20 · Android</p><a class="start" href="#panoramica">Attiva la protezione</a> <a class="start" href="#indice">Indice</a></div>
     <img class="hero-logo" src="assets/icona-v23.png" alt="MisterCall, icona dell’app">
   </div>
 </header>
@@ -61,6 +65,7 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
     <a href="#sospensione">App inutilizzate (facoltativo)</a>
     <a href="#livelli">Livelli di protezione</a>
     <a href="#opzioni">Filtri e controllo antispam</a>
+    <a href="#non-verificate">Chiamate non verificate</a>
     <a href="#orari">Silenziamento e contatti</a>
     <a href="#bloccati">Numeri bloccati</a>
     <a href="#sicuri">Numeri sicuri</a>
@@ -145,12 +150,32 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
   <h2>Filtri e controllo antispam</h2>
   <p>Nella Home, sotto <b>Impostazioni di blocco</b>, puoi scegliere quali filtri attivare in BASE e MAX.</p>
   <ul>
-    <li><b>Blocca call center e spam</b> attiva il controllo online per i numeri che arrivano alla verifica antispam. In BASE il controllo usa un database antispam. In MAX il controllo può consultare più database antispam. Se il controllo online non è disponibile, la chiamata può passare. I filtri locali continuano a funzionare.</li>
+    <li><b>Blocca call center e spam</b> attiva il controllo online per i numeri che arrivano alla verifica antispam. In BASE il controllo usa un database antispam. In MAX il controllo può consultare più database antispam. In caso di problemi di rete puoi scegliere come gestire le <a href="#non-verificate">chiamate non verificate</a>. I filtri locali continuano a funzionare.</li>
     <li><b>Blocca numeri nascosti</b> riguarda le chiamate che non mostrano il numero del chiamante.</li>
     <li><b>Blocca numeri stranieri</b> riguarda i numeri presentati con un prefisso internazionale diverso da +39. Può bloccare anche chiamate legittime. Con Dual SIM disattivato, il numero può entrare nei Bloccati. Se disattivi il filtro e vuoi ricevere ancora chiamate da quel numero, controlla anche la lista <b>Numeri bloccati</b>.</li>
     <li><b>Blocca numeri non in rubrica</b> riguarda i numeri che MisterCall può verificare come assenti dalla rubrica accessibile.</li>
   </ul>
   <p>Contatti presenti in rubrica e numeri nei <b>Sicuri</b> non verranno bloccati. Se hai attivato <b>Autorizza contatti in orari stabiliti</b>, anche una chiamata consentita può essere silenziata.</p>
+</section>
+<section class="section" id="non-verificate">
+  <h2>Silenzia le chiamate non verificate</h2>
+  <p>Se per problemi di rete MisterCall non riesce a verificare un numero sconosciuto, puoi scegliere se far squillare il telefono o silenziare la chiamata. In entrambi i casi puoi rispondere.</p>
+  <p>Con <b>BASE</b> o <b>MAX</b>, apri <b>Avanzate</b> e scorri fino a <b>Silenzia le chiamate non verificate</b>, subito sotto <b>Gestione chiamate</b>. L’opzione è disponibile dalla versione 1.0.20 e ha effetto quando è attivo il filtro <b>Blocca call center e spam</b>.</p>
+  <div class="guide-pair">
+    <figure>
+      <figcaption>Disattivata · Impostazione iniziale</figcaption>
+      <img loading="lazy" src="assets/non-verificate-off-v28.png" width="1080" height="750" alt="Interruttore grigio a sinistra. La chiamata squilla normalmente.">
+    </figure>
+    <figure>
+      <figcaption>Attivata · Chiamata silenziata</figcaption>
+      <img loading="lazy" src="assets/non-verificate-on-v28.png" width="1080" height="750" alt="Interruttore viola a destra. Puoi rispondere e a fine chiamata ricevi una notifica.">
+    </figure>
+  </div>
+  <h3>Cosa succede a fine chiamata?</h3>
+  <p><b>Con l’opzione disattivata</b>, la chiamata squilla normalmente. Se hai attivato <b>Notifica chiamata nuovo numero</b>, puoi ricevere la consueta domanda sul blocco del numero.</p>
+  <p><b>Con l’opzione attivata</b>, dopo una chiamata silenziata per precauzione ricevi l’avviso <b>Chiamata silenziata per precauzione</b> anche se hai disattivato <b>Notifica chiamata nuovo numero</b>. Tocca l’avviso e scegli <b>SÌ</b> per bloccare il numero oppure <b>NO</b> per aggiungerlo ai Sicuri. Se ignori l’avviso, il numero resta fuori da entrambe le liste.</p>
+  <div class="notice"><strong>Per ricevere l’avviso</strong>Nelle impostazioni di Android apri <b>App → MisterCall → Notifiche</b> e consenti le notifiche, inclusa la categoria <b>Feedback chiamate</b>.</div>
+  <p>Questa scelta riguarda solo i numeri che MisterCall non riesce a verificare. Restano valide le regole per le <a href="#gestione">chiamate bloccate</a> e il <a href="#orari">silenziamento per fascia oraria</a>.</p>
 </section>
 <section class="section" id="orari">
   <h2>Silenziamento e contatti autorizzati</h2>
@@ -178,7 +203,7 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 </section>
 <section class="section" id="notifiche-app">
 <div class="section-head"><span class="num">N</span><div><h2>Notifiche e domanda dopo la chiamata</h2><p>Le impostazioni delle notifiche sono disponibili in BASE e MAX.</p></div></div>
-<p>In <b>Avanzate</b> puoi attivare o disattivare separatamente le notifiche per i nuovi numeri bloccati e quelle per un nuovo numero. Disattivare una notifica non disattiva la protezione.</p>
+<p>In <b>Avanzate</b> puoi attivare o disattivare separatamente le notifiche per i nuovi numeri bloccati e quelle per un nuovo numero. La voce <b>Notifica chiamata nuovo numero</b> regola il feedback ordinario. L’avviso per le <a href="#non-verificate">chiamate silenziate per precauzione</a> resta indipendente da questa scelta.</p>
 <p>Dopo una chiamata consentita da un numero sconosciuto, la notifica può aprire la schermata <b>“CHIAMATA INDESIDERATA?”</b>: scegli <b>SÌ</b> per bloccare il numero oppure <b>NO</b> per considerarlo sicuro. Non viene proposta per ogni chiamata: contatti, numeri già nelle liste e numeri già valutati sono esclusi. La funzione richiede Android 12 o successivo e i permessi necessari.</p>
 <p>Se ignori la notifica senza scegliere SÌ o NO, il numero non viene considerato valutato e la domanda può ricomparire dopo una successiva chiamata.</p>
 <p>Per chiedere aiuto dalla notifica, configura prima una <a href="#assistenza-familiare">persona fidata in Assistenza familiare</a>.</p>
@@ -218,7 +243,7 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 </section>
 <section class="section" id="pubblicita">
 <div class="section-head"><span class="num">P</span><div><h2>Pubblicità e preferenze privacy</h2><p>Il consenso pubblicitario è separato dai permessi Android.</p></div></div>
-<p>In BASE possono comparire banner nella Home, in Avanzate, in Numeri sicuri, in Numeri bloccati e nella schermata di valutazione aperta dalla notifica dopo una chiamata. I banner hanno uno spazio dedicato, separato dai pulsanti.</p>
+<p>In BASE possono comparire banner nella Home, in Avanzate, in Numeri sicuri e in Numeri bloccati. I banner hanno uno spazio dedicato, separato dai pulsanti.</p>
 <p>Dopo la scelta di MisterCall come app antispam, la Home può mostrare il modulo per il consenso. Il modulo Google permette di scegliere le preferenze sul trattamento dei dati pubblicitari. La protezione telefonica non dipende dall’accettazione del consenso pubblicitario. In base alle scelte e alla disponibilità, possono comparire annunci limitati oppure nessun annuncio.</p>
 <p>Per rivedere le scelte, apri <b>Avanzate → Privacy pubblicità</b>, quando la voce è disponibile. In assenza di rete i banner possono non caricarsi; il controllo antispam esterno richiede invece una connessione.</p>
 <p>Consulta l’<a href="../">informativa privacy</a> per i dettagli sui dati trattati, sui servizi esterni e sulle richieste inviate dal modulo Contatti.</p>
@@ -255,6 +280,7 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 <section class="section" id="assistenza">
   <div class="section-head"><span class="num">?</span><div><h2>Problemi frequenti</h2><p>Controlli semplici prima di chiedere assistenza.</p></div></div>
   <details open><summary>MisterCall non blocca una chiamata</summary><ul><li>Verifica che sia selezionato BASE o MAX e controlla i filtri attivi.</li><li>Completa la configurazione iniziale.</li><li>Controlla l’impostazione ID chiamante e spam.</li><li>Controlla se il numero è in rubrica o nei Sicuri. Per il filtro antispam online verifica la connessione.</li></ul></details>
+  <details><summary>Perché una chiamata è stata silenziata?</summary><p>Se hai ricevuto l’avviso <b>Chiamata silenziata per precauzione</b>, MisterCall non è riuscito a verificare il numero. Per far squillare queste chiamate, disattiva <a href="#non-verificate">Silenzia le chiamate non verificate</a> in Avanzate. Controlla anche la <a href="#orari">fascia oraria</a> e la modalità silenziosa del telefono.</p></details>
   <details><summary>Hai negato un permesso</summary><p><a href="#ripresa">Riprendi la configurazione guidata</a> oppure apri le impostazioni Android, seleziona <b>App &gt; MisterCall</b> e controlla le autorizzazioni disponibili.</p></details>
   <details><summary>Devi contattare l’assistenza</summary><p>Usa il modulo <b>Contatti</b> nell’app oppure scrivi a <a href="mailto:mistercallsupport@gmail.com">mistercallsupport@gmail.com</a>. Indica il modello del telefono e il problema riscontrato. Il modulo richiede email e messaggio, consente un nome facoltativo e aggiunge automaticamente la versione Android.</p></details>
 </section>
@@ -265,6 +291,6 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 </section>
 </main>
 </div>
-<footer><strong>MisterCall</strong> · Manuale utente · Versione 1.0.16 (build 24) · 19 dicembre 2026</footer>
+<footer><strong>MisterCall</strong> · Manuale utente · Versione 1.0.20 (build 28) · 20 dicembre 2026</footer>
 </body>
 </html>

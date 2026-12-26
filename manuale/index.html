@@ -42,6 +42,7 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 #non-verificate .steps figure img{aspect-ratio:auto}
 .guide-pair.steps figcaption{margin:8px 0 0;color:var(--purple)}
 .guide-pair.steps img{border-radius:12px}
+.widget-demo{display:grid;grid-template-columns:1fr 1.2fr 1fr;align-items:center;gap:6px;max-width:510px;margin:18px auto 6px;padding:14px 8px;border-radius:22px;background:#214d75;color:white;text-align:center;font-size:clamp(.72rem,2.7vw,.95rem);line-height:1.4}.widget-demo img{width:44px;height:44px;display:block;margin:0 auto 4px}.widget-demo span{display:block;font-weight:750;font-size:1.7em}.widget-demo+figcaption{text-align:center;color:#49586d;font-size:.92rem}.section li+li{margin-top:.5em}#novita{scroll-margin-top:12px}.section h3{margin-top:1.4em}
 </style>
 </head>
 <body>
@@ -49,7 +50,7 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 <header>
   <div class="brand"><img src="assets/icona-v23.png" alt="Logo MisterCall"><span>Guida ufficiale · Manuale utente</span></div>
   <div class="hero">
-    <div><div class="eyebrow">Protezione dalle chiamate indesiderate</div><h1>Manuale di<br>MisterCall</h1><p>Versione 1.0.20 · Android</p><a class="start" href="#panoramica">Attiva la protezione</a> <a class="start" href="#indice">Indice</a></div>
+    <div><div class="eyebrow">Protezione dalle chiamate indesiderate</div><h1>Manuale di<br>MisterCall</h1><p>Versione 1.0.24 · Android</p><a class="start" href="#panoramica">Attiva la protezione</a> <a class="start" href="#novita">Novità</a> <a class="start" href="#indice">Indice</a></div>
     <img class="hero-logo" src="assets/icona-v23.png" alt="MisterCall, icona dell’app">
   </div>
 </header>
@@ -57,6 +58,7 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 <nav id="indice" aria-label="Indice del manuale">
   <div class="navtitle">Indice della guida</div>
   <div class="links">
+    <a href="#novita">Novità della versione 1.0.24</a>
     <a href="#benvenuto">Benvenuto</a>
     <a href="#panoramica">Prima configurazione</a>
     <a href="#contatti">1 · Contatti</a>
@@ -68,6 +70,10 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
     <a href="#ripresa">Riprendi la configurazione</a>
     <a href="#sospensione">App inutilizzate (facoltativo)</a>
     <a href="#livelli">Livelli di protezione</a>
+    <a href="#registro">Registro e riepilogo settimanale</a>
+    <a href="#widget">Widget e meteo</a>
+    <a href="#aspetto">Temi e foto personale</a>
+    <a href="#controllo">Avvisi di protezione</a>
     <a href="#opzioni">Filtri e controllo antispam</a>
     <a href="#non-verificate">Chiamate non verificate</a>
     <a href="#orari">Silenziamento e contatti</a>
@@ -89,6 +95,10 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
   <span class="pill">Guida utente</span><h2>Benvenuto in MisterCall</h2>
   <p>MisterCall è un’app pensata per aiutarti a proteggerti dalle chiamate indesiderate, come quelle provenienti da call center e numeri riconosciuti come spam.</p>
   <p>Il filtro automatico richiede Android 10 o successivo e la possibilità di scegliere un’app per l’identificazione delle chiamate e dello spam.</p>
+  <div id="novita" class="notice"><strong>Novità della versione 1.0.24</strong>
+  <p>Vuoi sapere quante chiamate hai evitato? Apri il <a href="#registro">registro di protezione</a>. Per vedere lo stato della protezione senza aprire l’app, aggiungi il <a href="#widget">widget con meteo facoltativo</a>.</p>
+  <p>Puoi anche <a href="#aspetto">scegliere uno sfondo</a>, <a href="#notifiche-app">gestire i numeri dalle notifiche</a> e <a href="#controllo">ricevere un avviso se la protezione si interrompe</a>.</p></div>
+  <p>Se la tua versione è precedente, alcune voci potrebbero mancare. Controlla se è disponibile un <a href="https://play.google.com/store/apps/details?id=com.carlo.callguard">aggiornamento su Google Play</a>. Tocca le immagini per ingrandirle. Alcuni esempi mostrano il tema classico o dati di prova.</p>
 <p>Hai già iniziato? <a href="#ripresa">Riprendi la configurazione</a>. Se la Home mostra già BASE o MAX, puoi passare ai <a href="#opzioni">filtri di blocco</a>.</p></section>
 <section class="section" id="panoramica">
 <div class="section-head"><span class="num">✓</span><div><h2>Prima configurazione</h2></div></div>
@@ -150,9 +160,62 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
   </div>
   
   <div class="guide-pair steps">
-    <figure><a href="assets/livelli.webp"><img loading="lazy" width="778" height="484" src="assets/livelli.webp" alt="Ingrandisci la schermata. Nella Home scegli OFF, BASE o MAX."></a><figcaption>Nella Home scegli OFF, BASE o MAX.</figcaption></figure>
+<figure><a href="assets/v32-01-home-max.webp"><img loading="lazy" width="1080" height="1920" src="assets/v32-01-home-max.webp" alt="Home con MAX selezionato, attività di protezione e filtri per due SIM"></a><figcaption>Scegli il livello di protezione. Subito sotto trovi «Apri registro».</figcaption></figure>
     <figure><a href="assets/menu.webp"><img loading="lazy" width="778" height="128" src="assets/menu.webp" alt="Ingrandisci la schermata. Dal menu in basso apri le liste e le impostazioni avanzate."></a><figcaption>Dal menu in basso apri le liste e le impostazioni avanzate.</figcaption></figure>
   </div>
+</section>
+<section class="section" id="registro">
+  <div class="section-head"><span class="num">R</span><div><h2>Registro e riepilogo settimanale</h2><p>Scopri quali chiamate sono state bloccate o silenziate e perché.</p></div></div>
+  <ol>
+    <li>Nella Home, sotto <b>Livello di protezione</b>, cerca <b>Attività di protezione</b>. Scegli <b>7 giorni</b> o <b>30 giorni</b> per vedere i conteggi e l’ultimo intervento.</li>
+    <li>Tocca <b>Apri registro</b>. Se nel periodo ci sono entrambi i tipi di intervento, puoi scegliere <b>Tutte</b>, <b>Bloccate</b> o <b>Silenziate</b>.</li>
+    <li>Tocca una riga per leggere ora, motivo e numero, quando disponibile. Se riconosci il chiamante, puoi aggiungerlo ai numeri sicuri. Per bloccarlo, scegli <b>Aggiungi agli indesiderati</b>. Controlla la scelta e tocca <b>Conferma</b>.</li>
+  </ol>
+  <div class="notice"><strong>Quale registro devo aprire?</strong>«Apri registro» nella Home mostra gli interventi di MisterCall. «Apri registro chiamate» in <a href="#bloccati">Bloccati</a> apre invece l’app Telefono per cercare una chiamata recente.</div>
+  <h3>Ricevi il riepilogo</h3>
+  <p>Scorri fino in fondo al registro e attiva <b>Notifica settimanale</b>. Se richiesto, abilita le notifiche nelle impostazioni di Android. Il primo riepilogo è previsto dopo una settimana. Se negli ultimi sette giorni non ci sono stati interventi, non ricevi la notifica.</p>
+  <h3>Elimina le voci</h3>
+  <p>Per cancellare una voce aprila e scegli <b>Elimina dal registro → Conferma</b>. Con <b>Svuota tutto il registro → Elimina tutto</b> cancelli anche le voci nascoste dal filtro. Le liste Bloccati e Sicuri restano invariate.</p>
+  <p>Il registro resta sul telefono e copre gli ultimi 30 giorni. Al primo aggiornamento alcuni interventi precedenti possono essere conteggiati senza che siano disponibili i dettagli.</p>
+</section>
+<section class="section" id="widget">
+  <div class="section-head"><span class="num">W</span><div><h2>Widget e meteo</h2><p>Controlla la protezione dalla schermata iniziale del telefono.</p></div></div>
+  <div class="step-grid"><div>
+  <h3>Aggiungi il widget</h3>
+  <p>Apri <b>Avanzate</b> e scorri fino a <b>MisterCall sulla schermata iniziale</b>. Tocca <b>Aggiungi widget</b> e conferma. Se lo hai già inserito, puoi scegliere <b>Aggiungi un altro widget</b>.</p>
+  <p>Se il telefono non apre la finestra, tieni premuto uno spazio vuoto della schermata iniziale, scegli <b>Widget</b>, cerca <b>MisterCall</b> e trascinalo dove preferisci.</p>
+  <p>Il formato compatto occupa normalmente quattro colonne e una riga. Se il telefono lo consente, tieni premuto il widget ed espandilo a due righe per vedere anche data e ora dell’ultimo intervento.</p></div>
+  <div class="guide-pair"><figure><a href="assets/v32-03-avanzate.webp"><img loading="lazy" width="1080" height="1920" src="assets/v32-03-avanzate.webp" alt="Scheda MisterCall sulla schermata iniziale, sotto Filtri numerici"></a><figcaption>Da Avanzate puoi aggiungere o personalizzare il widget.</figcaption></figure></div></div>
+  <figure style="margin:0"><div class="widget-demo" role="img" aria-label="Esempio con protezione BASE attiva, nove gradi a Roma e due chiamate bloccate">
+  <div><img src="assets/icona-v23.png" alt="">ATTIVA BASE</div><div><span>☀️ 9°C</span>Roma</div><div><b>Chiamate</b><br>2 bloccate</div></div><figcaption>Esempio di widget compatto con meteo attivo.</figcaption></figure>
+  <p>Tocca il <b>logo</b> per aprire MisterCall o <b>Chiamate</b> per aprire il registro. I conteggi coprono sempre 30 giorni, anche se nella Home hai selezionato 7 giorni. All’inizio puoi leggere «0 bloccate». Dopo il primo blocco le voci a zero vengono nascoste.</p>
+  <h3>Scegli colore e trasparenza</h3>
+  <p>Apri <b>Avanzate → Menu ⋮ → Widget e meteo</b> oppure tocca <b>Personalizza widget e meteo</b> nella scheda del widget. Scegli un colore e regola la trasparenza. A 0% lo sfondo è pieno, a 100% è invisibile. Controlla l’anteprima e tocca <b>Applica</b>. La scelta vale per tutti i widget MisterCall sul telefono.</p>
+  <h3>Mostra il meteo della tua città</h3>
+  <ol>
+    <li>Attiva <b>Meteo</b>. Puoi lasciare il meteo spento e usare comunque il widget.</li>
+    <li>Scrivi città e provincia e tocca <b>Cerca città</b>. In alternativa scegli <b>Usa posizione attuale</b> e consenti l’accesso alla posizione approssimativa quando Android lo chiede.</li>
+    <li>Controlla <b>Località scelta</b> e tocca <b>Applica</b>. L’anteprima usa dati di esempio. La stima per la città scelta apparirà sulla schermata iniziale.</li>
+  </ol>
+  <p>La città resta fissa quando ti sposti. Per cambiarla, ripeti la ricerca. Il widget invia le coordinate arrotondate a MET Norway per aggiornare la stima circa ogni ora, anche ad app chiusa. Android può ritardare gli aggiornamenti.</p>
+  <p>Per interrompere gli aggiornamenti ed eliminare la località salvata, disattiva <b>Meteo</b> e tocca <b>Applica</b>. Se rimuovi tutti i widget, gli aggiornamenti si fermano ma la città rimane salvata. <a href="../#meteo">Come viene usata la posizione</a>.</p>
+</section>
+<section class="section" id="aspetto">
+  <div class="section-head"><span class="num">T</span><div><h2>Temi e foto personale</h2></div></div>
+  <div class="step-grid"><div>
+  <p>Apri <b>Avanzate → Menu ⋮ → Aspetto e temi</b>. Anche la voce <b>Sfondo</b> apre la stessa anteprima.</p>
+  <ol><li>Scegli <b>Blu notte</b>, <b>Salvia</b>, <b>Classico</b> o <b>Scuro</b>. Con <b>Auto</b> il tema segue la modalità chiara o scura del telefono.</li>
+  <li>Scegli <b>Lago</b>, <b>Colline</b> o <b>Nessuno</b>. Per una foto personale tocca <b>Galleria</b> e seleziona l’immagine.</li>
+  <li>Regola la trasparenza delle schede. Da Android 12 puoi anche sfocare lo sfondo per rendere il testo più leggibile.</li>
+  <li>Tocca <b>Applica</b> per salvare oppure <b>Annulla</b> per mantenere l’aspetto precedente.</li></ol>
+  <p>Per tornare al tema iniziale scegli <b>Menu ⋮ → Ripristina aspetto → Ripristina</b>. Le impostazioni di protezione non cambiano.</p></div>
+  <div class="guide-pair"><figure><a href="assets/v32-lake.webp"><img loading="lazy" width="720" height="1600" src="assets/v32-lake.webp" alt="Editor Aspetto e temi con sfondo Lago e cursori per trasparenza e sfocatura"></a><figcaption>L’anteprima mostra il risultato prima di salvare.</figcaption></figure></div></div>
+</section>
+<section class="section" id="controllo">
+  <div class="section-head"><span class="num">!</span><div><h2>Avvisi di protezione</h2></div></div>
+  <p>Se una protezione già funzionante si interrompe, tocca l’avviso e segui la guida. Con <b>Protezione disattivata</b> seleziona di nuovo MisterCall come app antispam. Con <b>Protezione limitata</b> verifica i permessi di telefono e rubrica.</p>
+  <p>Il controllo è attivo per impostazione predefinita. Puoi gestirlo da <b>Avanzate → Menu ⋮ → Controllo protezione</b>. L’app verifica la configurazione all’apertura e circa ogni sei ore, secondo i tempi di Android. Se scegli volontariamente <b>OFF</b>, non ricevi questo avviso.</p>
+  <p>Dopo almeno 30 giorni senza aprire l’app, se la protezione è attiva e Android può limitare le app inutilizzate, potresti ricevere un promemoria silenzioso. Scegli <b>Apri MisterCall</b> per riaprire l’app oppure <b>Impostazioni</b> per controllare le <a href="#sospensione">restrizioni di Android</a>.</p>
 </section>
 <section class="section" id="opzioni">
   <h2>Filtri e controllo antispam</h2>
@@ -201,7 +264,7 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
   </ol>
   <p>Durante la fascia, se l’elenco delle eccezioni è vuoto vengono silenziate tutte le chiamate che passano i filtri.</p>
   <div class="guide-pair steps">
-    <figure><a href="assets/orari.webp"><img loading="lazy" width="778" height="722" src="assets/orari.webp" alt="Ingrandisci la schermata. Senza fascia oraria il silenziamento resta sempre attivo per chi non è autorizzato."></a><figcaption>Senza fascia oraria il silenziamento resta sempre attivo per chi non è autorizzato.</figcaption></figure>
+<figure><a href="assets/v32-08-fasce-silenzio.webp"><img loading="lazy" width="1080" height="1920" src="assets/v32-08-fasce-silenzio.webp" alt="Finestra per autorizzare i contatti Casa e Ufficio durante il silenziamento"></a><figcaption>Senza fascia oraria il silenziamento resta attivo finché lo disattivi.</figcaption></figure>
     <figure><a href="assets/fascia.webp"><img loading="lazy" width="778" height="778" src="assets/fascia.webp" alt="Ingrandisci la schermata. Per limitarlo a un periodo, imposta gli orari, scegli i contatti e salva."></a><figcaption>Per limitarlo a un periodo, imposta gli orari, scegli i contatti e salva.</figcaption></figure>
   </div>
 </section>
@@ -214,7 +277,7 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 <p>Con <b>SBLOCCA</b> rimuovi un numero dai Bloccati e lo aggiungi ai Sicuri.</p>
 <div class="notice"><strong>Versioni precedenti</strong>La funzione “SCEGLI DALLE CHIAMATE”, con fino a 10 numeri recenti e permesso Registro chiamate, appartiene alle versioni precedenti. Nella nuova versione è sostituita dalla condivisione o dall'inserimento manuale; non esiste un limite di 10 elementi per la lista Bloccati.</div>
   <div class="guide-pair steps">
-    <figure><a href="assets/bloccati.webp"><img loading="lazy" width="778" height="449" src="assets/bloccati.webp" alt="Ingrandisci la schermata. Inserisci il numero o apri il registro chiamate."></a><figcaption>Inserisci il numero o apri il registro chiamate.</figcaption></figure>
+<figure><a href="assets/v32-02-bloccati.webp"><img loading="lazy" width="1080" height="1920" src="assets/v32-02-bloccati.webp" alt="Numeri bloccati, campo del numero e pulsante Apri registro chiamate"></a><figcaption>Per bloccare un numero, inseriscilo e tocca «Blocca».</figcaption></figure>
     <figure><a href="assets/conferma-blocco.webp"><img loading="lazy" width="778" height="549" src="assets/conferma-blocco.webp" alt="Ingrandisci la schermata. Controlla il numero e tocca CONFERMA."></a><figcaption>Controlla il numero e tocca CONFERMA.</figcaption></figure>
   </div>
 </section>
@@ -229,8 +292,9 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 <section class="section" id="notifiche-app">
 <div class="section-head"><span class="num">N</span><div><h2>Notifiche e domanda dopo la chiamata</h2><p>Le impostazioni delle notifiche sono disponibili in BASE e MAX.</p></div></div>
 <p>In <b>Avanzate</b> puoi attivare o disattivare separatamente le notifiche per i nuovi numeri bloccati e quelle per un nuovo numero. La voce <b>Notifica chiamata nuovo numero</b> regola il feedback ordinario. L’avviso per le <a href="#non-verificate">chiamate silenziate per precauzione</a> resta indipendente da questa scelta.</p>
-<p>Dopo una chiamata consentita da un numero sconosciuto, la notifica può aprire la schermata <b>“CHIAMATA INDESIDERATA?”</b>: scegli <b>SÌ</b> per bloccare il numero oppure <b>NO</b> per considerarlo sicuro. Non viene proposta per ogni chiamata: contatti, numeri già nelle liste e numeri già valutati sono esclusi. La funzione richiede Android 12 o successivo e i permessi necessari.</p>
-<p>Se ignori la notifica senza scegliere SÌ o NO, il numero non viene considerato valutato e la domanda può ricomparire dopo una successiva chiamata.</p>
+<p>Quando ricevi una notifica di fine chiamata per un nuovo numero, espandila per vedere le azioni disponibili. Tocca <b>Blocca</b> per aggiungerlo agli indesiderati o <b>Aggiungi ai sicuri</b> per considerarlo sicuro. La lista si aggiorna subito. Puoi usare <b>Aggiungi ai sicuri</b> anche dalla notifica di blocco se riconosci il chiamante.</p>
+<p>Se preferisci vedere il numero prima di decidere, tocca il testo della notifica di fine chiamata. Nella schermata <b>«Chiamata indesiderata?»</b> scegli <b>SÌ</b> per bloccarlo oppure <b>NO</b> per aggiungerlo ai sicuri. La domanda richiede Android 12 o successivo e i permessi necessari. Non viene proposta per i contatti, i numeri già nelle liste e quelli già valutati.</p>
+<p>Se chiudi la notifica senza scegliere, le liste restano invariate e la domanda può ripresentarsi. Per controllare le autorizzazioni di Android, apri <b>Avanzate → Menu ⋮ → Notifiche</b>.</p>
 <p>Per chiedere aiuto dalla notifica, configura prima una <a href="#assistenza-familiare">persona fidata in Assistenza familiare</a>.</p>
   <div class="guide-pair steps">
     <figure><a href="assets/notifiche-app.webp"><img loading="lazy" width="778" height="614" src="assets/notifiche-app.webp" alt="Ingrandisci la schermata. Scegli quali notifiche ricevere in Avanzate."></a><figcaption>Scegli quali notifiche ricevere in Avanzate.</figcaption></figure>
@@ -313,8 +377,8 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
   <h2>Dual SIM · MAX</h2>
   <p>Su Android 11 o successivo, con due SIM attive, apri <b>Avanzate → Dualsim</b> e attiva <b>Attiva Dualsim</b>. Abbina le rubriche <b>Personale</b> e <b>Lavoro</b> alle linee e tocca <b>SALVA</b>. Se i nomi delle SIM sono uguali o assenti, usa <b>VERIFICA SIM NELLE IMPOSTAZIONI</b> per identificarle.</p>
   <div class="guide-pair steps">
-    <figure><a href="assets/menu-max.webp"><img loading="lazy" width="778" height="670" src="assets/menu-max.webp" alt="Ingrandisci la schermata. In Avanzate apri Dualsim."></a><figcaption>In Avanzate apri Dualsim.</figcaption></figure>
-    <figure><a href="assets/dual-on.webp"><img loading="lazy" width="778" height="1640" src="assets/dual-on.webp" alt="Ingrandisci la schermata. Abbina ogni linea alla sua rubrica e salva. L’esempio mostra due SIM simulate."></a><figcaption>Abbina ogni linea alla sua rubrica e salva. L’esempio mostra due SIM simulate.</figcaption></figure>
+<figure><a href="assets/v32-05-dualsim.webp"><img loading="lazy" width="1080" height="1920" src="assets/v32-05-dualsim.webp" alt="Attivazione Dualsim e nomi delle due linee"></a><figcaption>Attiva Dualsim e verifica i nomi delle linee.</figcaption></figure>
+<figure><a href="assets/v32-04-associazione-sim.webp"><img loading="lazy" width="1080" height="1920" src="assets/v32-04-associazione-sim.webp" alt="SIM 1 associata a Lavoro e SIM 2 a Personale"></a><figcaption>Scegli la rubrica per ogni SIM e tocca «Salva».</figcaption></figure>
   </div>
   <p>Torna alla Home e usa <b>Filtri per linea</b> per gestire per ogni SIM il blocco dei numeri nascosti, stranieri e non in rubrica. La verifica dei contatti usa la rubrica associata alla linea. Se quella rubrica non è accessibile, il blocco dei numeri non in rubrica è disabilitato per la SIM interessata.</p>
 </section>
@@ -322,18 +386,20 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
   <h2>Filtri numerici · MAX</h2>
   <p>Apri <b>Avanzate → Filtri numerici</b>. Tocca <b>AGGIUNGI FILTRO</b>, scegli <b>Inizia con</b>, <b>Contiene</b> o <b>Finisce con</b>, inserisci le cifre e salva. Puoi attivare, modificare o eliminare le regole singolarmente. Per i numeri italiani le regole sulle cifre ignorano +39 e 0039. Per gli altri includono il prefisso del Paese.</p>
   <div class="guide-pair steps">
-    <figure><a href="assets/filtri-max.webp"><img loading="lazy" width="778" height="1498" src="assets/filtri-max.webp" alt="Ingrandisci la schermata. Apri AGGIUNGI FILTRO per creare una regola."></a><figcaption>Apri AGGIUNGI FILTRO per creare una regola.</figcaption></figure>
+<figure><a href="assets/v32-06-filtri-numerici.webp"><img loading="lazy" width="1080" height="1920" src="assets/v32-06-filtri-numerici.webp" alt="Regole sul numero con i pulsanti Aggiungi filtro e Prova un numero"></a><figcaption>Tocca «Aggiungi filtro» per creare una regola.</figcaption></figure>
     <figure><a href="assets/regola.webp"><img loading="lazy" width="778" height="835" src="assets/regola.webp" alt="Ingrandisci la schermata. Scegli dove cercare le cifre, inseriscile e salva."></a><figcaption>Scegli dove cercare le cifre, inseriscile e salva.</figcaption></figure>
   </div>
   <p>In <b>Prefissi internazionali</b> puoi bloccare i prefissi selezionati o bloccare tutti i prefissi tranne quelli selezionati. Disattiva <b>Blocca numeri stranieri</b> per personalizzare i prefissi. Puoi anche aggiungere un Paese o un’area. I numeri senza + o 00 vengono trattati come italiani. Se scegli <b>Blocca tutti i prefissi tranne…</b> e lasci la lista vuota, il filtro blocca tutti i numeri, salvo contatti riconosciuti e Sicuri.</p>
   <p>Usa <b>PROVA UN NUMERO</b> per controllare le regole numeriche e il blocco dei numeri stranieri. L’esito di una chiamata reale dipende anche da rubrica, liste personali e altri filtri. Una regola numerica non aggiunge da sola il numero ai Bloccati.</p>
   <div class="guide-pair steps">
+<figure><a href="assets/v32-07-prefissi.webp"><img loading="lazy" width="1080" height="1920" src="assets/v32-07-prefissi.webp" alt="Opzioni per bloccare i prefissi selezionati o tutti tranne quelli selezionati"></a><figcaption>Scegli quali prefissi bloccare o autorizzare.</figcaption></figure>
     <figure><a href="assets/prova.webp"><img loading="lazy" width="778" height="654" src="assets/prova.webp" alt="Ingrandisci la schermata. Inserisci un numero di prova per verificare le regole."></a><figcaption>Inserisci un numero di prova per verificare le regole.</figcaption></figure>
   </div>
 </section>
 <section class="section" id="backup">
   <h2>Backup e ripristino · MAX</h2>
   <p>Apri <b>Avanzate → Backup e ripristino</b>. Con <b>Esegui backup</b> scegli dove salvare il file. Include le liste Bloccati e Sicuri con le date disponibili, le opzioni di blocco e notifica, la modalità di gestione delle chiamate, i filtri numerici e le impostazioni Dual SIM. Conserva il file in un posto sicuro perché contiene i numeri delle tue liste.</p>
+  <p>Il backup manuale non include il registro di protezione, la foto personale o le impostazioni del widget. Sul nuovo telefono scegli di nuovo lo sfondo e, se vuoi il meteo, la località.</p>
   <p>Per importarlo, tocca <b>Ripristina backup</b>, scegli il file e conferma <b>Ripristina tutto</b>. Il ripristino sostituisce le liste e le impostazioni coperte dal backup. Se importi un backup precedente privo di filtri numerici, le regole attuali vengono azzerate. Sul nuovo telefono configura di nuovo i permessi Android, il livello di protezione e gli orari di silenziamento con le relative eccezioni.</p>
   <div class="guide-pair steps">
     <figure><a href="assets/backup.webp"><img loading="lazy" width="778" height="740" src="assets/backup.webp" alt="Ingrandisci la schermata. Esegui backup salva una copia. Ripristina backup importa un file esistente."></a><figcaption>Esegui backup salva una copia. Ripristina backup importa un file esistente.</figcaption></figure>
@@ -341,6 +407,9 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 </section>
 <section class="section" id="assistenza">
   <div class="section-head"><span class="num">?</span><div><h2>Problemi frequenti</h2><p>Controlli semplici prima di chiedere assistenza.</p></div></div>
+  <details><summary>Il widget mostra «—°C» oppure la città è sbagliata</summary><p>Controlla la connessione. La temperatura rimane vuota prima del primo aggiornamento o se l’ultimo dato risale a più di due ore prima. Se la città è sbagliata, apri <a href="#widget">Widget e meteo</a>, cercala indicando anche la provincia e tocca <b>Applica</b>.</p></details>
+  <details><summary>Non trovo una chiamata nel registro</summary><p>Controlla il periodo di 30 giorni e il filtro <b>Tutte</b>, se presente. Le chiamate che hanno squillato normalmente si trovano nell’app Telefono. <a href="#registro">Come leggere il registro</a>.</p></details>
+  <details><summary>La foto scelta non compare più</summary><p>Se hai spostato o eliminato il file, o se il servizio cloud non è raggiungibile, scegli di nuovo una foto disponibile da <a href="#aspetto">Sfondo → Galleria</a> e tocca <b>Applica</b>.</p></details>
   <details open><summary>MisterCall non blocca una chiamata</summary><ul><li>Verifica che sia selezionato BASE o MAX e controlla i filtri attivi.</li><li>Completa la configurazione iniziale.</li><li>Controlla l’impostazione ID chiamante e spam.</li><li>Controlla se il numero è in rubrica o nei Sicuri. Per il filtro antispam online verifica la connessione.</li></ul></details>
   <details><summary>Perché una chiamata è stata silenziata?</summary><p>Se hai ricevuto l’avviso <b>Chiamata silenziata per precauzione</b>, MisterCall non è riuscito a verificare il numero. Per far squillare queste chiamate, disattiva <a href="#non-verificate">Silenzia le chiamate non verificate</a> in Avanzate. Controlla anche la <a href="#orari">fascia oraria</a> e la modalità silenziosa del telefono.</p></details>
   <details><summary>Hai negato un permesso</summary><p><a href="#ripresa">Riprendi la configurazione guidata</a> oppure apri le impostazioni Android, seleziona <b>App &gt; MisterCall</b> e controlla le autorizzazioni disponibili.</p></details>
@@ -356,6 +425,6 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 </section>
 </main>
 </div>
-<footer><strong>MisterCall</strong> · Manuale utente · Versione 1.0.20 (build 28) · 20 dicembre 2026</footer>
+<footer><strong>MisterCall</strong> · Manuale utente · Versione 1.0.24 (build 32) · 26 dicembre 2026<br><a href="#indice">Torna all’indice</a> · <a href="../">Informativa sulla privacy</a></footer>
 </body>
 </html>

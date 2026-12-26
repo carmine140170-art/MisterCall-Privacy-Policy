@@ -13,7 +13,7 @@ h1{line-height:1.2} h2{margin-top:32px} a{color:#1565c0}
 <body>
 
 <h1>Privacy Policy di MisterCall</h1>
-<p class="updated"><strong>Ultimo aggiornamento: 11 dicembre 2026</strong></p>
+<p class="updated"><strong>Ultimo aggiornamento: 26 dicembre 2026</strong></p>
 
 <p>La presente Privacy Policy descrive il modo in cui l'applicazione <strong>MisterCall</strong> (“MisterCall”, “l'app” o “noi”) tratta i dati durante il suo utilizzo.</p>
 
@@ -60,7 +60,21 @@ h1{line-height:1.2} h2{margin-top:32px} a{color:#1565c0}
 <p>Nella nuova versione senza accesso diretto al registro, MisterCall riceve soltanto il contenuto che l'utente decide di condividere da un'altra app, selezionare tramite un'azione sul testo o incollare nel campo del numero. Il contenuto condiviso può comprendere testo o una scheda contatto (vCard). Viene elaborato localmente per individuare i numeri da proporre; l'aggiunta alla lista Bloccati richiede una conferma esplicita.</p>
 <p>Questa operazione non consulta il registro né la rubrica e non invia il contenuto condiviso ai servizi pubblicitari o a CallFilter. Il successivo controllo antispam delle chiamate rimane disciplinato dalla sezione 5. L'apertura dell'app Telefono non autorizza MisterCall a leggerne il registro. I numeri confermati sono conservati nelle liste locali; il contenuto ricevuto non viene archiviato come documento nell'app.</p>
 <h3>Registro delle chiamate nelle versioni precedenti</h3>
-<p>Le versioni precedenti che includono “SCEGLI DALLE CHIAMATE” possono richiedere READ_CALL_LOG per selezionare localmente un numero dalle chiamate recenti e aggiungerlo ai Bloccati. Questo accesso è stato rimosso dalla nuova versione, in preparazione alla data di aggiornamento della presente informativa. Fino all'aggiornamento dell'app, il comportamento dipende dalla versione installata.</p>
+<p>Le versioni precedenti che includono “SCEGLI DALLE CHIAMATE” possono richiedere READ_CALL_LOG per selezionare localmente un numero dalle chiamate recenti e aggiungerlo ai Bloccati. Le versioni attuali non richiedono questo permesso. Fino all'aggiornamento dell'app, il comportamento dipende dalla versione installata.</p>
+
+<h3>Attività di protezione e notifiche</h3>
+<p>Dalla versione 1.0.22, MisterCall mostra le chiamate bloccate o silenziate negli ultimi 30 giorni. È un registro dell’app distinto da quello di Android. Contiene data, ora, numero se disponibile, esito e motivo dell’intervento. Le statistiche coprono 7 o 30 giorni. Il widget mostra lo stato della protezione e i conteggi degli ultimi 30 giorni. In formato esteso può mostrare anche data e ora dell’ultimo intervento. Chi vede la schermata iniziale può leggere queste informazioni.</p>
+<p>Il registro resta sul dispositivo ed è escluso dai backup. Le voci più vecchie di 30 giorni vengono eliminate alla pulizia periodica successiva. Puoi eliminare singole voci o svuotare il registro da «Attività di protezione». Il widget ricorda separatamente se è già avvenuto un blocco, senza conservarne il numero. Per la diagnostica locale l’app conserva gli ultimi 50 controlli con data, ora, esito e motivo, senza numeri. Alla prima creazione del registro può recuperare da questi controlli gli interventi degli ultimi 30 giorni.</p>
+<p>Il riepilogo settimanale facoltativo riporta i conteggi in una notifica locale. Dalla versione 1.0.23, l’app registra sul telefono l’ultima apertura per un eventuale promemoria dopo almeno 30 giorni di inattività. Se il controllo protezione è attivo, verifica periodicamente ruolo antispam e permessi e conserva lo stato necessario a evitare avvisi ripetuti. Puoi disattivare il controllo nelle impostazioni di MisterCall. Le azioni «Blocca» e «Aggiungi ai sicuri» aggiornano le liste sul dispositivo. Puoi gestire la visibilità delle notifiche dalle impostazioni Android.</p>
+
+<h3>Foto personale come sfondo</h3>
+<p>Dalla versione 1.0.23 puoi scegliere una singola immagine tramite il selettore di Android. MisterCall la legge per mostrarti l’anteprima e, se applichi la scelta, conserva sul dispositivo il riferimento al file e l’autorizzazione di lettura. Non richiede accesso generale alla galleria e non carica la foto sui propri server. Se selezioni un file nel cloud, il relativo fornitore può scaricarlo sul telefono. Dalla versione 1.0.24, quando applichi uno sfondo diverso, l’app rilascia il permesso relativo alla foto sostituita. Il file originale rimane nella tua raccolta.</p>
+
+<h3 id="meteo">Meteo facoltativo e posizione approssimativa</h3>
+<p>Dalla versione 1.0.24 il meteo è disattivato per impostazione predefinita. In «Avanzate → Menu → Widget e meteo» puoi cercare una città senza concedere il permesso di posizione. Se scegli «Usa posizione attuale», MisterCall chiede ad Android la posizione approssimativa una sola volta per ciascuna richiesta, mentre usi l’app. Il servizio di ricerca geografica del dispositivo può elaborare online la città digitata o le coordinate per individuare la località.</p>
+<p>Quando premi «Applica», MisterCall memorizza il nome della località e le coordinate arrotondate a due decimali. Con il widget installato, l’app invia queste coordinate tramite HTTPS all’Istituto meteorologico norvegese (MET Norway) per ottenere una stima della temperatura e delle condizioni dell’ora corrente. L’aggiornamento è previsto circa ogni ora, anche ad app chiusa, in base alla rete e ai tempi di Android. La località rimane fissa finché la cambi. Il widget non segue i tuoi spostamenti.</p>
+<p>MET Norway riceve anche l’indirizzo IP della connessione e un identificativo comune dell’app. La richiesta non include numeri di telefono, contatti o identificatori pubblicitari. MET Norway conserva i registri degli accessi a Oslo secondo le proprie <a href="https://api.met.no/doc/TermsOfService">condizioni del servizio</a>. La località scelta per il meteo non viene fornita da MisterCall agli inserzionisti. Il trattamento dell’indirizzo IP da parte dei servizi pubblicitari è descritto nella sezione 10.</p>
+<p>Il widget rende visibile il nome della località sulla schermata iniziale. La località e l’ultimo dato meteo sono esclusi dal backup Android. Il widget smette di mostrare la temperatura dopo due ore senza aggiornamenti. Per eliminare la località e i dati meteo salvati nell’app e interrompere gli aggiornamenti, disattiva «Meteo» e premi «Applica». Rimuovere tutti i widget interrompe gli aggiornamenti ma conserva la scelta. Revocare il permesso Android impedisce nuove rilevazioni e non cancella la città già impostata.</p>
 
 <h3>Dati e impostazioni salvati sul dispositivo</h3>
 <p>MisterCall salva localmente sul dispositivo alcune informazioni necessarie al funzionamento dell'app, tra cui, a seconda delle funzioni utilizzate:</p>
@@ -90,6 +104,9 @@ h1{line-height:1.2} h2{margin-top:32px} a{color:#1565c0}
 <h3>Accesso al registro delle chiamate</h3>
 <p>La nuova versione senza accesso diretto al registro non richiede <code>READ_CALL_LOG</code>. Nelle versioni precedenti che lo includono, il permesso viene richiesto quando l'utente sceglie la funzione di selezione dalle chiamate recenti. La condivisione nella nuova versione utilizza soltanto i dati forniti dall'utente e, per eventuali file condivisi compatibili, un accesso temporaneo di sola lettura al contenuto selezionato.</p>
 
+<h3>Posizione approssimativa</h3>
+<p>Il permesso facoltativo <code>ACCESS_COARSE_LOCATION</code> serve a trovare la località per il meteo su tua richiesta. Non sono richiesti permessi per la posizione precisa o in background. Puoi usare la protezione antispam anche senza il meteo.</p>
+
 <h3>Notifiche</h3>
 <p>Il permesso relativo alle notifiche può essere utilizzato per mostrare all'utente le notifiche e le richieste di feedback relative alle chiamate gestite da MisterCall.</p>
 
@@ -113,6 +130,10 @@ h1{line-height:1.2} h2{margin-top:32px} a{color:#1565c0}
 <p>Per la verifica della reputazione del numero, il Worker può trasmetterlo a <strong>CallFilter.app</strong>. Con la protezione <strong>MAX</strong>, se CallFilter non classifica la chiamata come da bloccare, il Worker può interrogare anche <strong>CallerAPI</strong> con il numero in formato internazionale.</p>
 <p>La verifica della presenza del numero nella rubrica avviene sul dispositivo. La richiesta antispam non include i nomi dei contatti, l'intera rubrica o il contenuto della conversazione.</p>
 <p>Per maggiori informazioni, consulta le informative di <a href="https://callfilter.app/privacy-policy/it">CallFilter.app</a> e <a href="https://firebase.google.com/support/privacy">Firebase</a>.</p>
+
+<h3>Diagnostica tecnica dei controlli antispam</h3>
+<p>Per analizzare errori e ritardi, l’app associa al singolo controllo un identificativo casuale e misura i tempi delle varie fasi. In caso di anomalia, la versione distribuita può inviare automaticamente al servizio di MisterCall su Cloudflare un rapporto con tale identificativo, orario, esito, motivo tecnico, tempi di risposta, tipo di rete e versioni di Android e dell’app. Il rapporto utilizza Firebase App Check e non include il numero, la rubrica o l’audio della chiamata. L’identificativo permette di correlare il rapporto con i dati tecnici dello stesso controllo.</p>
+<p>Il telefono può ritentare l’invio entro 24 ore dall’evento. Questo limite riguarda i tentativi sul telefono. Il servizio utilizza l’indirizzo IP per limitare gli abusi e può registrare gli eventi tecnici nei log di Cloudflare Workers. I tempi di disponibilità seguono la configurazione e i limiti del servizio di <a href="https://developers.cloudflare.com/workers/observability/logs/workers-logs/">registrazione di Cloudflare</a>. Per richieste sui dati tecnici puoi contattare il titolare.</p>
 
 <h2>6. Dati delle chiamate e contenuto delle conversazioni</h2>
 <p>MisterCall utilizza le informazioni necessarie alla gestione e allo screening delle chiamate telefoniche.</p>

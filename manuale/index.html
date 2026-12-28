@@ -51,7 +51,7 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 <header>
   <div class="brand"><img src="assets/icona-v23.png" alt="Logo MisterCall"><span>Guida ufficiale · Manuale utente</span></div>
   <div class="hero">
-    <div><div class="eyebrow">Protezione dalle chiamate indesiderate</div><h1>Manuale di<br>MisterCall</h1><p>Versione 1.0.24 · Android</p><a class="start" href="#panoramica">Attiva la protezione</a> <a class="start" href="#novita">Novità</a> <a class="start" href="#indice">Indice</a></div>
+    <div><div class="eyebrow">Protezione dalle chiamate indesiderate</div><h1>Manuale di<br>MisterCall</h1><p>Versione 1.0.30 · Android</p><a class="start" href="#panoramica">Attiva la protezione</a> <a class="start" href="#novita">Novità</a> <a class="start" href="#indice">Indice</a></div>
     <img class="hero-logo" src="assets/icona-v23.png" alt="MisterCall, icona dell’app">
   </div>
 </header>
@@ -59,7 +59,7 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 <nav id="indice" aria-label="Indice del manuale">
   <div class="navtitle">Indice della guida</div>
   <div class="links">
-    <a href="#novita">Novità della versione 1.0.24</a>
+    <a href="#novita">Novità della versione 1.0.30</a>
     <a href="#benvenuto">Benvenuto</a>
     <a href="#panoramica">Prima configurazione</a>
     <a href="#contatti">1 · Contatti</a>
@@ -72,7 +72,7 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
     <a href="#sospensione">App inutilizzate (facoltativo)</a>
     <a href="#livelli">Livelli di protezione</a>
     <a href="#registro">Registro e riepilogo settimanale</a>
-    <a href="#widget">Widget e meteo</a>
+    <a href="#widget">Widget e statistiche chiamate</a>
     <a href="#aspetto">Temi e foto personale</a>
     <a href="#controllo">Avvisi di protezione</a>
     <a href="#opzioni">Filtri e controllo antispam</a>
@@ -96,10 +96,10 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
   <span class="pill">Guida utente</span><h2>Benvenuto in MisterCall</h2>
   <p>MisterCall è un’app pensata per aiutarti a proteggerti dalle chiamate indesiderate, come quelle provenienti da call center e numeri riconosciuti come spam.</p>
   <p>Il filtro automatico richiede Android 10 o successivo e la possibilità di scegliere un’app per l’identificazione delle chiamate e dello spam.</p>
-  <div id="novita" class="notice"><strong>Novità della versione 1.0.24</strong>
-  <p>Vuoi sapere quante chiamate hai evitato? Apri il <a href="#registro">registro di protezione</a>. Per vedere lo stato della protezione senza aprire l’app, aggiungi il <a href="#widget">widget con meteo facoltativo</a>.</p>
+  <div id="novita" class="notice"><strong>Novità della versione 1.0.30</strong>
+  <p>Vuoi sapere quante chiamate hai evitato? Apri il <a href="#registro">registro di protezione</a>. Per vedere lo stato della protezione senza aprire l’app, aggiungi il <a href="#widget">widget con statistiche delle chiamate degli ultimi 30 giorni</a>.</p>
   <p>Puoi anche <a href="#aspetto">scegliere uno sfondo</a>, <a href="#notifiche-app">gestire i numeri dalle notifiche</a> e <a href="#controllo">ricevere un avviso se la protezione si interrompe</a>.</p></div>
-  <p>Se la tua versione è precedente, alcune voci potrebbero mancare. Controlla se è disponibile un <a href="https://play.google.com/store/apps/details?id=com.carlo.callguard">aggiornamento su Google Play</a>. Tocca le immagini per ingrandirle. Alcuni esempi mostrano il tema classico o dati di prova.</p>
+  <p>Se la tua versione è precedente, alcune voci potrebbero mancare. Controlla se è disponibile un <a href="https://play.google.com/store/apps/details?id=com.carlo.callguard">aggiornamento su Google Play</a>. Tocca le immagini per ingrandirle. Alcune immagini sono esempi illustrativi di versioni precedenti o mostrano dati di prova; le voci possono differire leggermente.</p>
 <p>Hai già iniziato? <a href="#ripresa">Riprendi la configurazione</a>. Se la Home mostra già BASE o MAX, puoi passare ai <a href="#opzioni">filtri di blocco</a>.</p></section>
 <section class="section" id="panoramica">
 <div class="section-head"><span class="num">✓</span><div><h2>Prima configurazione</h2></div></div>
@@ -180,31 +180,23 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
   <p>Il registro resta sul telefono e copre gli ultimi 30 giorni. Al primo aggiornamento alcuni interventi precedenti possono essere conteggiati senza che siano disponibili i dettagli.</p>
 </section>
 <section class="section" id="widget">
-  <div class="section-head"><span class="num">W</span><div><h2>Widget e meteo</h2><p>Controlla la protezione dalla schermata iniziale del telefono.</p></div></div>
-  <div class="step-grid"><div>
+  <div class="section-head"><span class="num">W</span><div><h2>Widget e statistiche chiamate</h2><p>Controlla la protezione dalla schermata iniziale del telefono.</p></div></div>
   <h3>Aggiungi il widget</h3>
-  <p>Apri <b>Avanzate</b> e scorri fino a <b>MisterCall sulla schermata iniziale</b>. Tocca <b>Aggiungi widget</b> e conferma. Se lo hai già inserito, puoi scegliere <b>Aggiungi un altro widget</b>.</p>
+  <p>Apri <b>Avanzate</b> e cerca la scheda <b>MisterCall sulla schermata iniziale</b>. Tocca <b>Aggiungi widget</b> e conferma.</p>
   <p>Se il telefono non apre la finestra, tieni premuto uno spazio vuoto della schermata iniziale, scegli <b>Widget</b>, cerca <b>MisterCall</b> e trascinalo dove preferisci.</p>
-  <p>Il formato compatto occupa normalmente quattro colonne e una riga. Se il telefono lo consente, tieni premuto il widget ed espandilo a due righe per vedere anche data e ora dell’ultimo intervento.</p></div>
-  <div class="guide-pair"><figure><a href="assets/v32-03-avanzate.webp"><img loading="lazy" width="1080" height="1920" src="assets/v32-03-avanzate.webp" alt="Scheda MisterCall sulla schermata iniziale, sotto Filtri numerici"></a><figcaption>Da Avanzate puoi aggiungere o personalizzare il widget.</figcaption></figure></div></div>
-  <figure style="margin:0"><div class="widget-demo" role="img" aria-label="Esempio con protezione BASE attiva, nove gradi a Roma e due chiamate bloccate">
-  <div><img src="assets/icona-v23.png" alt="">ATTIVA BASE</div><div><span>☀️ 9°C</span>Roma</div><div><b>Chiamate</b><br>2 bloccate</div></div><figcaption>Esempio di widget compatto con meteo attivo.</figcaption></figure>
-  <p>Tocca il <b>logo</b> per aprire MisterCall o <b>Chiamate</b> per aprire il registro. I conteggi coprono sempre 30 giorni, anche se nella Home hai selezionato 7 giorni. All’inizio puoi leggere «0 bloccate». Dopo il primo blocco le voci a zero vengono nascoste.</p>
+  <p>Il formato compatto occupa normalmente quattro colonne e una riga. Se il telefono lo consente, tieni premuto il widget ed espandilo a due righe per vedere anche la data e l’ora dell’ultimo intervento, quando disponibili.</p>
+  <figure style="margin:0"><div class="widget-demo" role="img" aria-label="Esempio illustrativo: protezione BASE attiva, quattro chiamate bloccate, di cui tre spam e una straniera, e due chiamate silenziate">
+  <div><img src="assets/icona-v23.png" alt="">ATTIVA-BASE</div><div><span>4</span>Bloccate</div><div>3 Spam e call center<br>1 Straniere<br>2 Silenziate</div></div><figcaption>Esempio illustrativo di widget con statistiche a 30 giorni.</figcaption></figure>
+  <p>Tocca il <b>logo</b> per aprire MisterCall o il <b>conteggio delle chiamate</b> per aprire il registro. Il widget riassume gli ultimi 30 giorni, anche se nella Home hai selezionato 7 giorni. Mostra il totale dei blocchi e, quando presenti, le categorie spam e call center, numeri nascosti, numeri stranieri e chiamate silenziate.</p>
+  <div class="notice"><strong>Da dove viene il conteggio iniziale?</strong>Alla prima aggiunta vengono inclusi anche i numeri inseriti in Bloccati negli ultimi 30 giorni, compresi quelli aggiunti a mano. I numeri già presenti nel registro dei blocchi non vengono conteggiati due volte. Il totale iniziale, quindi, non rappresenta necessariamente solo chiamate bloccate in automatico. I numeri recuperati escono dal conteggio dopo 30 giorni.</div>
   <h3>Scegli colore e trasparenza</h3>
-  <p>Apri <b>Avanzate → Menu ⋮ → Widget e meteo</b> oppure tocca <b>Personalizza widget e meteo</b> nella scheda del widget. Scegli un colore e regola la trasparenza. A 0% lo sfondo è pieno, a 100% è invisibile. Controlla l’anteprima e tocca <b>Applica</b>. La scelta vale per tutti i widget MisterCall sul telefono.</p>
-  <h3>Mostra il meteo della tua città</h3>
-  <ol>
-    <li>Attiva <b>Meteo</b>. Puoi lasciare il meteo spento e usare comunque il widget.</li>
-    <li>Scrivi città e provincia e tocca <b>Cerca città</b>. In alternativa scegli <b>Usa posizione attuale</b> e consenti l’accesso alla posizione approssimativa quando Android lo chiede.</li>
-    <li>Controlla <b>Località scelta</b> e tocca <b>Applica</b>. L’anteprima usa dati di esempio. La stima per la città scelta apparirà sulla schermata iniziale.</li>
-  </ol>
-  <p>La città resta fissa quando ti sposti. Per cambiarla, ripeti la ricerca. Il widget invia le coordinate arrotondate a MET Norway per aggiornare la stima circa ogni ora, anche ad app chiusa. Android può ritardare gli aggiornamenti.</p>
-  <p>Per interrompere gli aggiornamenti ed eliminare la località salvata, disattiva <b>Meteo</b> e tocca <b>Applica</b>. Se rimuovi tutti i widget, gli aggiornamenti si fermano ma la città rimane salvata. <a href="../#meteo">Come viene usata la posizione</a>.</p>
+  <p>Tocca <b>Personalizza widget</b> nella scheda del widget. Scegli un colore e regola la trasparenza. A 0% lo sfondo è pieno, a 100% è invisibile. Controlla l’anteprima e tocca <b>Applica</b>. La scelta vale per tutti i widget MisterCall sul telefono.</p>
+  <p>La versione 1.0.30 non include il meteo e non richiede la posizione per il widget.</p>
 </section>
 <section class="section" id="aspetto">
   <div class="section-head"><span class="num">T</span><div><h2>Temi e foto personale</h2></div></div>
   <div class="step-grid"><div>
-  <p>Apri <b>Avanzate → Menu ⋮ → Aspetto e temi</b>. Anche la voce <b>Sfondo</b> apre la stessa anteprima.</p>
+  <p>Apri <b>Avanzate → Menu ⋮ → Temi e sfondo</b>.</p>
   <ol><li>Scegli <b>Blu notte</b>, <b>Salvia</b>, <b>Classico</b> o <b>Scuro</b>. Con <b>Auto</b> il tema segue la modalità chiara o scura del telefono.</li>
   <li>Scegli <b>Lago</b>, <b>Colline</b> o <b>Nessuno</b>. Per una foto personale tocca <b>Galleria</b> e seleziona l’immagine.</li>
   <li>Regola la trasparenza delle schede. Da Android 12 puoi anche sfocare lo sfondo per rendere il testo più leggibile.</li>
@@ -400,7 +392,7 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 <section class="section" id="backup">
   <h2>Backup e ripristino · MAX</h2>
   <p>Apri <b>Avanzate → Backup e ripristino</b>. Con <b>Esegui backup</b> scegli dove salvare il file. Include le liste Bloccati e Sicuri con le date disponibili, le opzioni di blocco e notifica, la modalità di gestione delle chiamate, i filtri numerici e le impostazioni Dual SIM. Conserva il file in un posto sicuro perché contiene i numeri delle tue liste.</p>
-  <p>Il backup manuale non include il registro di protezione, la foto personale o le impostazioni del widget. Sul nuovo telefono scegli di nuovo lo sfondo e, se vuoi il meteo, la località.</p>
+  <p>Il backup manuale non include il registro di protezione, la foto personale o le impostazioni del widget. Sul nuovo telefono scegli di nuovo lo sfondo e personalizza il widget.</p>
   <p>Per importarlo, tocca <b>Ripristina backup</b>, scegli il file e conferma <b>Ripristina tutto</b>. Il ripristino sostituisce le liste e le impostazioni coperte dal backup. Se importi un backup precedente privo di filtri numerici, le regole attuali vengono azzerate. Sul nuovo telefono configura di nuovo i permessi Android, il livello di protezione e gli orari di silenziamento con le relative eccezioni.</p>
   <div class="guide-pair steps">
     <figure><a href="assets/backup.webp"><img loading="lazy" width="778" height="740" src="assets/backup.webp" alt="Ingrandisci la schermata. Esegui backup salva una copia. Ripristina backup importa un file esistente."></a><figcaption>Esegui backup salva una copia. Ripristina backup importa un file esistente.</figcaption></figure>
@@ -408,7 +400,7 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 </section>
 <section class="section" id="assistenza">
   <div class="section-head"><span class="num">?</span><div><h2>Problemi frequenti</h2><p>Controlli semplici prima di chiedere assistenza.</p></div></div>
-  <details><summary>Il widget mostra «—°C» oppure la città è sbagliata</summary><p>Controlla la connessione. La temperatura rimane vuota prima del primo aggiornamento o se l’ultimo dato risale a più di due ore prima. Se la città è sbagliata, apri <a href="#widget">Widget e meteo</a>, cercala indicando anche la provincia e tocca <b>Applica</b>.</p></details>
+  <details><summary>Non trovo il widget o voglio modificare il suo aspetto</summary><p>Segui le istruzioni nella sezione <a href="#widget">Widget e statistiche chiamate</a>. Se la procedura di aggiunta dall’app non funziona, cerca il widget dal menu della schermata iniziale del telefono.</p></details>
   <details><summary>Non trovo una chiamata nel registro</summary><p>Controlla il periodo di 30 giorni e il filtro <b>Tutte</b>, se presente. Le chiamate che hanno squillato normalmente si trovano nell’app Telefono. <a href="#registro">Come leggere il registro</a>.</p></details>
   <details><summary>La foto scelta non compare più</summary><p>Se hai spostato o eliminato il file, o se il servizio cloud non è raggiungibile, scegli di nuovo una foto disponibile da <a href="#aspetto">Sfondo → Galleria</a> e tocca <b>Applica</b>.</p></details>
   <details open><summary>MisterCall non blocca una chiamata</summary><ul><li>Verifica che sia selezionato BASE o MAX e controlla i filtri attivi.</li><li>Completa la configurazione iniziale.</li><li>Controlla l’impostazione ID chiamante e spam.</li><li>Controlla se il numero è in rubrica o nei Sicuri. Per il filtro antispam online verifica la connessione.</li></ul></details>
@@ -426,6 +418,6 @@ footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.86
 </section>
 </main>
 </div>
-<footer><strong>MisterCall</strong> · Manuale utente · Versione 1.0.24 (build 32) · 26 dicembre 2026<br><a href="#indice">Torna all’indice</a> · <a href="../">Informativa sulla privacy</a></footer>
+<footer><strong>MisterCall</strong> · Manuale utente · Versione 1.0.30 (build 38) · 28 dicembre 2026<br><a href="#indice">Torna all’indice</a> · <a href="../">Informativa sulla privacy</a></footer>
 </body>
 </html>
